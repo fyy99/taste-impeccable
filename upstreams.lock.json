@@ -2,7 +2,7 @@
   "schema_version": 1,
   "transform_version": 11,
   "role_contract_version": 1,
-  "reviewed_at": "2026-11-28",
+  "reviewed_at": "2026-12-01",
   "generated_by": "scripts/sync_upstreams.py",
   "policy": {
     "orchestration_is_manual": true,
@@ -111,9 +111,9 @@
     "impeccable": {
       "repository": "https://github.com/pbakaus/impeccable.git",
       "web_repository": "https://github.com/pbakaus/impeccable",
-      "ref": "refs/tags/skill-v4.11.1",
+      "ref": "refs/tags/skill-v4.12.1",
       "release_tag_pattern": "skill-v*",
-      "commit": "2fc5e1459efbbf06d92c7306517c286bf12490cf",
+      "commit": "4192acd317acc338a5e2a931eec6ba483af81698",
       "license": "Apache-2.0",
       "license_path": "LICENSE",
       "notice_path": "NOTICE.md",
@@ -172,27 +172,27 @@
       },
       "engine_version_source": ".agents/skills/impeccable/scripts/VERSION",
       "engine": {
-        "version": "0.1.31",
+        "version": "0.1.33",
         "assets": {
           "darwin-arm64": {
-            "url": "https://github.com/pbakaus/impeccable/releases/download/engine-v0.1.31/impeccable-darwin-arm64",
-            "sha256": "0d96cf802af6c52f3ed0925a409c7f4a1eda6a4c4b8274ff545b1d23e8dd6ae6"
+            "url": "https://github.com/pbakaus/impeccable/releases/download/engine-v0.1.33/impeccable-darwin-arm64",
+            "sha256": "9cb1ab013ee26d58bdae8fad2a0c5d9b5d26e8a57b2c7ba7434cb6e35c03072e"
           },
           "darwin-x64": {
-            "url": "https://github.com/pbakaus/impeccable/releases/download/engine-v0.1.31/impeccable-darwin-x64",
-            "sha256": "af28d77242fc345f11ade5075c304beef2e938a3df70905a95f9864708ee0a2a"
+            "url": "https://github.com/pbakaus/impeccable/releases/download/engine-v0.1.33/impeccable-darwin-x64",
+            "sha256": "b4bf2cabcf88b39150348ef767af24a9fffe0cfe745a461087fab16bfd4de868"
           },
           "linux-arm64": {
-            "url": "https://github.com/pbakaus/impeccable/releases/download/engine-v0.1.31/impeccable-linux-arm64",
-            "sha256": "fd488471ae6df728e260bb54c26d0f7fa9235765777f8ee2ff28e9d3dba0dc6b"
+            "url": "https://github.com/pbakaus/impeccable/releases/download/engine-v0.1.33/impeccable-linux-arm64",
+            "sha256": "f95b2f5338c3bfffc98df5096aec60efca36789c611c441a06a9f9560cd21305"
           },
           "linux-x64": {
-            "url": "https://github.com/pbakaus/impeccable/releases/download/engine-v0.1.31/impeccable-linux-x64",
-            "sha256": "01c642862b0e505277bb8810b1a74aacc42b2b38eb24bc69bc0bcf324089be77"
+            "url": "https://github.com/pbakaus/impeccable/releases/download/engine-v0.1.33/impeccable-linux-x64",
+            "sha256": "625a5f37c07c947f36c8283c4fc855719315e46130f369fb681719cb99f0a533"
           },
           "windows-x64": {
-            "url": "https://github.com/pbakaus/impeccable/releases/download/engine-v0.1.31/impeccable-windows-x64.exe",
-            "sha256": "f6606bbf6bd8993e2b0dab98261c27659a865e7dcbc775986d40e8808527ff47"
+            "url": "https://github.com/pbakaus/impeccable/releases/download/engine-v0.1.33/impeccable-windows-x64.exe",
+            "sha256": "c65f668ed800d3aca6dc9a443aa1c84c6d6d3d2e5fa86a73795ec8ec01304366"
           }
         }
       },
@@ -203,10 +203,10 @@
     "impeccable:.agents/skills/impeccable/reference/audit.md": "5d22e7c5d242f5aa966494fecd7d39af7542e592a9c6efbac1c7e067cba3c8f1",
     "impeccable:.agents/skills/impeccable/reference/critique-rubric.md": "ba070404e3f61c62b40c25a5d096b803825408de12a0fbb559b1587c89692866",
     "impeccable:.agents/skills/impeccable/reference/critique.md": "fbe555927cb18d63da6f39520fe4b6830e51d3c3d8c5e024405ac0e0ea32f774",
-    "impeccable:.agents/skills/impeccable/scripts/VERSION": "52be6f5d9d6c95e7f5bf4ec77caa5aa5971caabeb3296aa66fe9e82dd07da6f8",
+    "impeccable:.agents/skills/impeccable/scripts/VERSION": "ff2f6790884758032578c21511c047d1f2730bca0530b9db47e8a1fbf49a3fda",
     "impeccable:LICENSE": "02bb8c3b4e70190e3986c0404ad2fd8d639b4f534252d82379cc1b502b6d1812",
     "impeccable:NOTICE.md": "01bf53e5d24d64e19e9e1c33b24c37cef0d314323df7bf678c6ba22d4528a115",
-    "impeccable:skill/scripts/engine-checksums.txt": "e514889a77d22ff8e7e5bea929fb1d8d69a3a0aded0be673a672b4317c99cc95",
+    "impeccable:skill/scripts/engine-checksums.txt": "12b381f9a8c0b13e666fc2862db7beb8e18526f5133256d45b59dadade2b4272",
     "taste:LICENSE": "4575a543ab88dad12ccea7d97e563d0bce5b448b06072e65d3264497dad326df",
     "taste:skills/taste-skill/SKILL.md": "0c7a5852a5217be79cab422c6d58329b776f0c25bd6da8a7a01707ce75be6206",
     "taste:skills/taste-skill/assets/effects/ascii-shade/meta.json": "b2af7c7d4535633af94428aa33939797ad0a6050233fdad15139fca2475633cd",
@@ -259,19 +259,19 @@
   },
   "artifacts": {
     "plugins/taste-impeccable/skills/design-frontend/references/impeccable/cognitive-load.md": {
-      "sha256": "c4d0b09ff6fceca67f5c4f0de09e15dc577c55daab0cbd74160fe6da12e62104"
+      "sha256": "0fcc0e41872a911be7765a47240744e3970518b60296ddcc1bcc22fd0065b0a3"
     },
     "plugins/taste-impeccable/skills/design-frontend/references/impeccable/heuristics.md": {
-      "sha256": "18eb097c0b1acc026e069b06305b5c08cafafb02d2e904f40bbacceb6b1d3867"
+      "sha256": "871253c646a31b324343a0ab554331d023ffbaf565cfbab4fe98109875c6efca"
     },
     "plugins/taste-impeccable/skills/design-frontend/references/impeccable/personas.md": {
-      "sha256": "4c2acf9d3d2eba7226811bec565b21ff3f617702029a2389aff1aae2e49f51a9"
+      "sha256": "7757b2fcae19baa34aa547c320e50cc0f411a8985ae173db612085189546309a"
     },
     "plugins/taste-impeccable/skills/design-frontend/references/impeccable/review-method.md": {
-      "sha256": "ae03360810bb029ac9b0ff4c2175061a9cd5c0305f66375bc73e644b56b76696"
+      "sha256": "84d6a122211faecfd712bb6498a4aeabe0b531cd7df34dbe8590d36b408d87e3"
     },
     "plugins/taste-impeccable/skills/design-frontend/references/impeccable/technical-audit.md": {
-      "sha256": "e157a4ee9e85e62f73e8c7a46358778e210ab4cc778d9794c09f9f4ff3cec0a5"
+      "sha256": "a02366113ac65a77270ccf1ad1dcaa29b540eaf286b3d6a73d0521fb329e9e20"
     },
     "plugins/taste-impeccable/skills/design-frontend/references/taste/assets/effects/ascii-shade/meta.json": {
       "sha256": "b2af7c7d4535633af94428aa33939797ad0a6050233fdad15139fca2475633cd"
@@ -418,10 +418,10 @@
       "sha256": "19361782dc212843a1ccd6f302379da65ea468ef6eaf380fca12cbb542e50ba3"
     },
     "plugins/taste-impeccable/skills/design-frontend/scripts/detect.mjs": {
-      "sha256": "bfce15ad08e4f85143a5c9a270a093ac2dc81e389a0c9a48544e6ea1f5bb16a4"
+      "sha256": "11078108cb24076325efc7545ad950a5d90bea38c22881d5278fe4743a811a74"
     },
     "plugins/taste-impeccable/skills/design-frontend/scripts/detector/engine.json": {
-      "sha256": "104053aa9520caac11c916ec16a7219582308105e4f1eed105a04dac73ff2584"
+      "sha256": "232196011c30c2f1cfcdbdfc072bcc2fa03e457e0ad69feec239188849e6b81b"
     }
   }
 }
