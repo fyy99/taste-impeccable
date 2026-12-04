@@ -351,6 +351,13 @@ def generate_impeccable_references(
         "Read critique-rubric.md as part of Assessment A. When a sub-agent runs A, give it the file's path so it reads the rubric itself, and the parent does not load it. When A runs in this context (native critiques, or the single-context fallback), read the rubric here before scoring.",
         "Read cognitive-load.md, heuristics.md and personas.md in the isolated Assessment A context before scoring. The parent packet remains self-contained."
     )
+    # 审校发现沿用角色编号，不引入上游历史报告依赖。
+    assessment_a = assessment_a.replace(
+        "(`F1`, `F2`, ...)", "(`A-001`, `A-002`, ...)"
+    ).replace(
+        "Do **not** cap or bundle them: the next run checks each one.",
+        "Record each distinct, supported finding so the parent can track it through adjudication."
+    ).replace("(`F3, F7 -> 3`)", "(`A-003, A-007 -> 3`)")
     lines = []
     for line in assessment_a.splitlines():
         target = "heuristics.md"
@@ -395,6 +402,11 @@ def generate_impeccable_references(
         "> *Consult the [Personas reference](#persona-based-design-testing) below.*",
         "> Consult `personas.md`.",
     )
+    report = report.replace(
+        "The 3-5 most impactful design problems, ordered by importance.",
+        "Summarize the 3-5 most impactful design problems here, ordered by importance. "
+        "Include all supported findings in the review result without dropping any from adjudication."
+    ).replace("**[F? · P?] What**", "**[A-nnn · P?] What**")
     report = report.replace(
         "(see [Issue Severity below](#issue-severity-p0p3) for definitions)",
         "(see `heuristics.md` for severity definitions)",
