@@ -311,142 +311,56 @@ def generate_impeccable_references(
     critique = critique_raw.decode("utf-8")
     audit = audit_raw.decode("utf-8")
 
-    # 上游原生平台单审校例外不适用于本项目的双角色证据契约。
-    critique = critique.replace(
-        ", except on a native platform (see Assessment Orchestration).", "."
-    ).replace(" Native platforms run A alone (see Assessment Orchestration).", "")
-    critique = critique.replace(
-        ", or the platform is native (see Assessment Orchestration).", "."
-    )
-    native_start = "**Native platforms** (`ios` / `android` / `adaptive`):"
-    if native_start in critique:
-        critique = remove_between(critique, native_start, "Delegate Assessment A and Assessment B")
-    critique = critique.replace(
-        "- Native: `Method: design review only (detector not applicable, native platform)`\n", ""
-    )
-    native_note = (
-        "For native source, the web detector is not applicable; never treat an empty "
-        "markup scan as native validation. Keep both independent reviewers: A uses "
-        "platform-appropriate UX criteria and B verifies build, simulator/device, "
-        "accessibility and actual interaction evidence. The parent scope gate and "
-        "read-only isolation contract still apply.\n\n"
+    # 编排、扫描入口和交付由本项目控制；只从上游抽取审校准则和评分材料。
+    assessment_a = between(critique, "### Assessment A: Design Review", "### Assessment B:")
+    criteria = between(assessment_a, "Evaluate:", "Pass the path to")
+    for label, target in (
+        ("Cognitive load", "cognitive-load.md"),
+        ("Nielsen heuristics", "heuristics.md"),
+        ("Persona red flags", "personas.md"),
+    ):
+        criteria = "\n".join(
+            line.replace("[critique-rubric.md](critique-rubric.md)", f"`{target}`")
+            if line.startswith(f"- **{label}:") else line
+            for line in criteria.splitlines()
+        )
+
+    criteria = criteria.replace(
+        "marking any heuristic the mode-applicability rule allows as `n/a` rather than forcing a score.",
+        "marking genuinely inapplicable heuristics as `n/a` with a reason. For Persuade or "
+        "Experience surfaces, heuristics 7 and 10 may be inapplicable."
     )
 
-    invariants = between(critique, "### Hard Invariants", "### Setup")
-    invariants = "\n".join(
-        line
-        for line in invariants.splitlines()
-        if "local server started only for critique" not in line
-        and "user-visible overlay" not in line
-        and "question" not in line.lower()
-        and "incomplete run" not in line
-    ).rstrip()
-    orchestration = between(
-        critique, "### Assessment Orchestration", "Codex sub-agent gate"
-    ).rstrip()
-    assessment_a = between(
-        critique, "### Assessment A: Design Review", "### Assessment B:"
-    ).rstrip()
-    assessment_a = assessment_a.replace(
-        "Read critique-rubric.md as part of Assessment A. When a sub-agent runs A, give it the file's path so it reads the rubric itself, and the parent does not load it. When A runs in this context (native critiques, or the single-context fallback), read the rubric here before scoring.",
-        "Read cognitive-load.md, heuristics.md and personas.md in the isolated Assessment A context before scoring. The parent packet remains self-contained."
-    )
-    # 审校发现沿用角色编号，不引入上游历史报告依赖。
-    assessment_a = assessment_a.replace(
-        "(`F1`, `F2`, ...)", "(`A-001`, `A-002`, ...)"
-    ).replace(
-        "Do **not** cap or bundle them: the next run checks each one.",
-        "Record each distinct, supported finding so the parent can track it through adjudication."
-    ).replace("(`F3, F7 -> 3`)", "(`A-003, A-007 -> 3`)")
-    lines = []
-    for line in assessment_a.splitlines():
-        target = "heuristics.md"
-        if "Cognitive load" in line:
-            target = "cognitive-load.md"
-        elif "Persona red flags" in line:
-            target = "personas.md"
-        lines.append(line.replace("[critique-rubric.md](critique-rubric.md)", f"`{target}`"))
-    assessment_a = "\n".join(lines)
-    orchestration = orchestration.replace("read [critique-rubric.md](critique-rubric.md) now,", "read cognitive-load.md, heuristics.md and personas.md now,")
-    assessment_b = between(
-        critique, "### Assessment B: Detector + Browser Evidence", "Browser visualization is required"
-    ).rstrip()
-    report = between(
-        critique, "### Generate Combined Critique Report", "### Persist the Snapshot"
-    )
-    report = between(report, "### Generate Combined Critique Report", "#### Questions to Consider")
-    report = report.replace(
-        "The persisted snapshot is only an archive/backlog for later commands.", ""
-    )
-    report = report.replace(
-        "The persisted snapshot must record the applicable maximum and which heuristics were scored n/a.",
-        "The report must record the applicable maximum and which heuristics were scored n/a.",
-    )
-    report = re.sub(
-        r"\n\*\*Visual overlays\*\* \(if injection succeeded\):.*?\n",
-        "\n",
-        report,
-        flags=re.DOTALL,
-    )
-    report = report.replace(
-        "If `AGENTS.md` contains a `## Design Context` section from `impeccable init`, "
-        "also generate 1-2 project-specific personas from the audience/brand info.",
-        "If project instructions provide audience or brand context, also generate "
-        "1-2 project-specific personas from that information.",
-    )
-    report = report.replace(
-        "> *Consult the [Heuristics Scoring Guide](#heuristics-scoring-guide) section below.*",
-        "> Consult `heuristics.md`.",
-    )
-    report = report.replace(
-        "> *Consult the [Personas reference](#persona-based-design-testing) below.*",
-        "> Consult `personas.md`.",
-    )
-    report = report.replace(
-        "The 3-5 most impactful design problems, ordered by importance.",
-        "Summarize the 3-5 most impactful design problems here, ordered by importance. "
-        "Include all supported findings in the review result without dropping any from adjudication."
-    ).replace("**[F? · P?] What**", "**[A-nnn · P?] What**")
-    report = report.replace(
-        "(see [Issue Severity below](#issue-severity-p0p3) for definitions)",
-        "(see `heuristics.md` for severity definitions)",
-    )
     review_method = (
         "# Impeccable Independent Review Method\n\n"
-        "This filtered reference is review-only. The builder owns every code change; "
-        "reviewers return evidence and findings but never edit the target.\n\n"
-        f"{native_note}{invariants}\n\n"
-        f"{orchestration}\n\n"
-        "The parent orchestrator decides whether delegation is available. When it is "
-        "available, keep both review packets self-contained and prevent either reviewer "
-        "from seeing the other's output before synthesis.\n\n"
-        f"{assessment_a}\n\n"
-        f"{assessment_b}\n\n"
-        "For viewable targets, collect real desktop and mobile screenshots with the "
-        "available browser tooling. Report missing browser access as an evidence gap; "
-        "do not claim a visual check that did not run.\n\n"
-        f"{report}"
+        "This reference is review-only. Follow the parent skill for scope, isolation, "
+        "degradation and adjudication. Keep both independent reviewers and their packets "
+        "separate. For one shared window, finish A and restore its state before starting B.\n\n"
+        "For native source, the web detector is not applicable. A uses platform-appropriate "
+        "UX criteria. B verifies build, simulator or device, accessibility and interaction "
+        "evidence. An empty markup scan is not native validation.\n\n"
+        "### Assessment A: Design Review\n\n"
+        "Read the three rubric references named below. Keep detector results out of A's "
+        "context. Inspect the live page when possible. If it cannot run, check the target "
+        "and freshness of any committed screenshots against the current implementation. "
+        "Label them as historical evidence and record the missing runtime coverage.\n\n"
+        f"{criteria}\n\n"
+        "Give each supported finding an A-series ID (`A-001`, `A-002`, …) and record "
+        "severity, criterion, evidence, location, impact and the smallest safe remedy. "
+        "If scoring heuristics, link possible improvements to those IDs.\n\n"
+        "### Assessment B: Detector and Browser Evidence\n\n"
+        "For applicable local web sources, use the bundled read-only scanner:\n\n"
+        "```bash\nnode <skill-root>/scripts/detect.mjs --json --no-config [target]\n```\n\n"
+        "Report the scan's scope and validate hits in context. An empty result does not "
+        "validate layout. Use the available browser tooling for desktop, mobile and "
+        "interaction evidence. Record failed or unavailable checks as evidence gaps.\n\n"
+        "### Combined Report\n\n"
+        "Synthesize A and B after both finish. Summarize the highest-impact problems and "
+        "retain every supported finding for adjudication under the parent contract. Keep "
+        "the two roles' IDs, label conflicts and false positives, and disclose evidence gaps. "
+        "If giving a heuristic score, use the rating bands in `heuristics.md` and state the "
+        "applicable maximum and any criteria marked n/a."
     )
-    review_method = review_method.replace(
-        ".agents/skills/impeccable/scripts/impeccable detect",
-        "node <skill-root>/scripts/detect.mjs",
-    )
-    review_method = review_method.replace(
-        "node <skill-root>/scripts/detect.mjs --json [target]",
-        "node <skill-root>/scripts/detect.mjs --json --no-config [target]",
-    )
-    review_method = review_method.replace(
-        "- Pass markup files/directories as `[target]`; do not pass CSS-only files.",
-        "- This combined plugin always uses `--no-config`: it neither reads nor writes "
-        "Impeccable configuration.\n"
-        "- Pass markup files/directories as `[target]`; do not pass CSS-only files.",
-    )
-    review_method = review_method.replace("`impeccable detect`", "`detect.mjs`")
-    review_method = review_method.replace(" The persisted snapshot is an archive of that run.", "")
-    review_method = review_method.replace(
-        "[Scoring the report](#scoring-the-report)", "`heuristics.md`"
-    ).replace("[critique-rubric.md](critique-rubric.md)", "`personas.md`").replace("critique-rubric.md", "personas.md")
-    review_method = filter_impeccable_lines(review_method)
 
     cognitive = between(
         rubric, "### Cognitive Load Assessment", "### Heuristics Scoring Guide"
@@ -455,27 +369,16 @@ def generate_impeccable_references(
         rubric, "### Heuristics Scoring Guide", "### Persona-Based Design Testing"
     )
     scoring = between(critique, "### Scoring the report")
-    # 上游的联系支持即 P1 提示不符合本项目按用户任务影响裁定严重度的契约。
-    scoring = "\n".join(line for line in scoring.splitlines() if not line.startswith("**Tip**:"))
+    # 采用上游评分区间，严重度定义来自本项目，不装载上游定级或修复规则。
+    scoring = between(scoring, "### Scoring the report", "#### Issue Severity")
     heuristics += (
         f"\n<!-- scoring_source: {config['web_repository']}/blob/{config['commit']}/{critique_path}; "
         f"source_sha256: {critique_digest} -->\n\n" + scoring + "\n"
-    )
-    upstream_heuristic_severity = """| **P0** | Blocking | Prevents task completion entirely | Fix immediately; this is a showstopper |
-| **P1** | Major | Causes significant difficulty or confusion | Fix before release |
-| **P2** | Minor | Annoyance, but workaround exists | Fix in next pass |
-| **P3** | Polish | Nice-to-fix, no real user impact | Fix if time permits |"""
-    combined_heuristic_severity = """| **P0** | Blocking | Prevents task completion entirely | Blocks the gate |
-| **P1** | Major | Causes significant difficulty or confusion | Blocks the gate when supported |
-| **P2** | Minor | Material but non-blocking user impact | Advisory; parent may accept only when material and low-risk |
-| **P3** | Polish | Nice-to-have, no real user impact | Advisory only; never auto-remediate |"""
-    if upstream_heuristic_severity not in heuristics:
-        raise SyncError(
-            "Impeccable heuristic severity table changed upstream; review the "
-            "unified P0-P3 transform before syncing"
-        )
-    heuristics = heuristics.replace(
-        upstream_heuristic_severity, combined_heuristic_severity
+        "#### Issue Severity (P0–P3)\n\n"
+        "- **P0:** Verified failure that prevents a core task or causes severe harm. Blocks the gate.\n"
+        "- **P1:** Supported major difficulty in a user task or material breach of the brief. Blocks the gate.\n"
+        "- **P2:** Material but non-blocking impact. Advisory; adopt only when justified and low-risk.\n"
+        "- **P3:** Minor polish. Advisory only; never auto-remediate.\n"
     )
     personas = between(rubric, "### Persona-Based Design Testing")
     personas = personas.replace(
@@ -518,7 +421,7 @@ advisory."""
         "impeccable/review-method.md": (
             critique_path,
             critique_digest,
-            "extract-review-method;drop-persistence-questions-actions-mutators;adapt-detector-path",
+            "extract-design-criteria;use-local-read-only-review-contract",
             review_method,
         ),
         "impeccable/cognitive-load.md": (
