@@ -17,6 +17,7 @@ import shutil
 import subprocess
 import sys
 import tempfile
+import urllib.request
 from pathlib import Path
 from typing import Any
 
@@ -99,33 +100,25 @@ def resolve_ref(repository: str, ref: str) -> str:
     return commit
 
 
-def semantic_tag_key(tag: str) -> tuple[int, ...] | None:
-    match = re.fullmatch(r"skill-v(\d+(?:\.\d+)*)", tag)
-    if not match:
-        return None
-    return tuple(int(piece) for piece in match.group(1).split("."))
-
-
 def resolve_latest_release(repository: str, pattern: str) -> tuple[str, str]:
-    output = run_git(["ls-remote", "--tags", repository, pattern, f"{pattern}^{{}}"])
-    raw: dict[str, str] = {}
-    peeled: dict[str, str] = {}
-    for line in output.splitlines():
-        commit, full_ref = line.split(maxsplit=1)
-        short = full_ref.removeprefix("refs/tags/")
-        if short.endswith("^{}"):
-            peeled[short[:-3]] = commit
-        else:
-            raw[short] = commit
-    candidates = [
-        (semantic_tag_key(tag), tag)
-        for tag in raw
-        if fnmatch.fnmatch(tag, pattern) and semantic_tag_key(tag) is not None
-    ]
-    if not candidates:
-        raise SyncError(f"未找到匹配 {pattern} 的稳定 Skill tag")
-    _, tag = max(candidates)
-    return tag, peeled.get(tag, raw[tag])
+    """上游测试版也使用纯数字标签，稳定通道由官方 skills 字段决定。"""
+    request = urllib.request.Request(
+        "https://impeccable.style/api/version",
+        headers={"User-Agent": "taste-impeccable/1.0 (+https://github.com/fyy99/taste-impeccable)",
+                 "Accept": "application/json", "Cache-Control": "no-cache"},
+    )
+    with urllib.request.urlopen(request, timeout=20) as response:
+        try:
+            metadata = json.load(response)
+        except ValueError as exc:
+            raise SyncError("Impeccable 稳定通道返回无效 JSON") from exc
+    version = metadata.get("skills") if isinstance(metadata, dict) else None
+    if not isinstance(version, str) or not re.fullmatch(r"[0-9]+[.][0-9]+[.][0-9]+", version):
+        raise SyncError("Impeccable 稳定通道缺少有效的 skills 版本")
+    tag = f"skill-v{version}"
+    if not fnmatch.fnmatchcase(tag, pattern):
+        raise SyncError(f"官方稳定标签 {tag} 不符合锁文件规则 {pattern}")
+    return tag, resolve_ref(repository, f"refs/tags/{tag}")
 
 
 class GitSnapshot:
