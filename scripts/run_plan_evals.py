@@ -23,7 +23,7 @@ CASES_PATH = ROOT / "evals" / "cases.json"
 SCHEMA_PATH = ROOT / "evals" / "plan-trace.schema.json"
 BASELINE_PATH = ROOT / "evals" / "baselines" / "plan-trace.json"
 FAILED_RUN_PATH = ROOT / "evals" / "runs" / "last-run.json"
-BASELINE_CODEX_VERSION = "codex-cli 0.177.3"
+BASELINE_CODEX_VERSION = "codex-cli 0.178.0-alpha.5"
 SAMPLES_PER_CASE = 3
 
 
