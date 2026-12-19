@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "transform_version": 13,
+  "transform_version": 14,
   "role_contract_version": 1,
-  "reviewed_at": "2026-12-16",
+  "reviewed_at": "2026-12-19",
   "generated_by": "scripts/sync_upstreams.py",
   "policy": {
     "orchestration_is_manual": true,
@@ -30,7 +30,7 @@
       "repository": "https://github.com/Leonxlnx/taste-skill.git",
       "web_repository": "https://github.com/Leonxlnx/taste-skill",
       "ref": "refs/heads/main",
-      "commit": "952435f63acece7d2fcb4b4d3c1786c1c43603e0",
+      "commit": "bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb",
       "license": "MIT",
       "license_path": "LICENSE",
       "skill_source": "skills/taste-skill/SKILL.md",
@@ -105,7 +105,55 @@
         "assets/effects/ruled-grounds/meta.json": "assets/effects/ruled-grounds/meta.json",
         "assets/effects/silk-folds/meta.json": "assets/effects/silk-folds/meta.json",
         "assets/effects/soft-light-bars/meta.json": "assets/effects/soft-light-bars/meta.json",
-        "assets/effects/spotlight-cone/meta.json": "assets/effects/spotlight-cone/meta.json"
+        "assets/effects/spotlight-cone/meta.json": "assets/effects/spotlight-cone/meta.json",
+        "assets/layout/recent.mjs": "assets/layout/recent.mjs",
+        "scripts/ask-outcome.mjs": "scripts/ask-outcome.mjs",
+        "scripts/choice-check.mjs": "scripts/choice-check.mjs",
+        "scripts/craft-checks.mjs": "scripts/craft-checks.mjs",
+        "scripts/finish-checks.mjs": "scripts/finish-checks.mjs",
+        "scripts/heading-copy.mjs": "scripts/heading-copy.mjs",
+        "scripts/image-size.mjs": "scripts/image-size.mjs",
+        "scripts/lib/browser.mjs": "scripts/lib/browser.mjs",
+        "scripts/lib/calm-colour.mjs": "scripts/lib/calm-colour.mjs",
+        "scripts/lib/close-callback.mjs": "scripts/lib/close-callback.mjs",
+        "scripts/lib/composed.mjs": "scripts/lib/composed.mjs",
+        "scripts/lib/deadline.mjs": "scripts/lib/deadline.mjs",
+        "scripts/lib/display-name.mjs": "scripts/lib/display-name.mjs",
+        "scripts/lib/files.mjs": "scripts/lib/files.mjs",
+        "scripts/lib/headline-list.mjs": "scripts/lib/headline-list.mjs",
+        "scripts/lib/help.mjs": "scripts/lib/help.mjs",
+        "scripts/lib/kit-manifest.mjs": "scripts/lib/kit-manifest.mjs",
+        "scripts/lib/motion-stage.mjs": "scripts/lib/motion-stage.mjs",
+        "scripts/lib/named-items.mjs": "scripts/lib/named-items.mjs",
+        "scripts/lib/net.mjs": "scripts/lib/net.mjs",
+        "scripts/lib/parts.mjs": "scripts/lib/parts.mjs",
+        "scripts/lib/pattern-check.mjs": "scripts/lib/pattern-check.mjs",
+        "scripts/lib/photo-band.mjs": "scripts/lib/photo-band.mjs",
+        "scripts/lib/photo-grade.mjs": "scripts/lib/photo-grade.mjs",
+        "scripts/lib/photo-subject.mjs": "scripts/lib/photo-subject.mjs",
+        "scripts/lib/proc.mjs": "scripts/lib/proc.mjs",
+        "scripts/lib/serve.mjs": "scripts/lib/serve.mjs",
+        "scripts/lib/shader-templates.mjs": "scripts/lib/shader-templates.mjs",
+        "scripts/lib/study-measure.mjs": "scripts/lib/study-measure.mjs",
+        "scripts/moments.mjs": "scripts/moments.mjs",
+        "scripts/openings.mjs": "scripts/openings.mjs",
+        "scripts/page-rhythm.mjs": "scripts/page-rhythm.mjs",
+        "scripts/part-fixtures.mjs": "scripts/part-fixtures.mjs",
+        "scripts/picture-phone-checks.mjs": "scripts/picture-phone-checks.mjs",
+        "scripts/place-address.mjs": "scripts/place-address.mjs",
+        "scripts/rule-checks.mjs": "scripts/rule-checks.mjs",
+        "scripts/screen-checks.mjs": "scripts/screen-checks.mjs",
+        "scripts/slip-checks.mjs": "scripts/slip-checks.mjs",
+        "scripts/still-finish.mjs": "scripts/still-finish.mjs",
+        "scripts/story-check.mjs": "scripts/story-check.mjs",
+        "scripts/study-checks.mjs": "scripts/study-checks.mjs",
+        "scripts/lib/scene-stage.mjs": "scripts/lib/scene-stage.mjs",
+        "scripts/lib/photo-pair.mjs": "scripts/lib/photo-pair.mjs",
+        "references/writing.md": "references/writing.md",
+        "library/stories.json": "library/stories.json",
+        "assets/openings/index.json": "assets/openings/index.json",
+        "assets/layout/motion-audit.js": "assets/layout/motion-audit.js",
+        "assets/layout/layout-check.js": "assets/layout/layout-check.js"
       }
     },
     "impeccable": {
@@ -208,54 +256,102 @@
     "impeccable:NOTICE.md": "8c71f64b2cfcfedcb927ae7e3ef2220279f5c516611d3f5487b291add8cc1308",
     "impeccable:skill/scripts/engine-checksums.txt": "1275dec64eee07ff9c39ce8ff3c0a6b8bb44a56d9ce02a6687eede6c758da742",
     "taste:LICENSE": "4575a543ab88dad12ccea7d97e563d0bce5b448b06072e65d3264497dad326df",
-    "taste:skills/taste-skill/SKILL.md": "0c7a5852a5217be79cab422c6d58329b776f0c25bd6da8a7a01707ce75be6206",
-    "taste:skills/taste-skill/assets/effects/ascii-shade/meta.json": "b2af7c7d4535633af94428aa33939797ad0a6050233fdad15139fca2475633cd",
-    "taste:skills/taste-skill/assets/effects/aurora-curtains/meta.json": "e5b5a0b7aa8a34d5406d64030385bcc739ea9a70eb328e049408b85334e81f7b",
-    "taste:skills/taste-skill/assets/effects/bayer-dither/meta.json": "7030d442fbfe6a34b53d55dfeb42c3d6aff3d20268f8b4286e6b3cca6bb8aeaa",
-    "taste:skills/taste-skill/assets/effects/caustics/meta.json": "de0512a2103564f2dde47d22cfe9a03602370216ea16a24ca746dd93bcc52309",
-    "taste:skills/taste-skill/assets/effects/contour-lines/meta.json": "b6304ab285dfc2db8d47e9b0aeeaa9b4e848a70d44eabb4243b7a25a91af1264",
-    "taste:skills/taste-skill/assets/effects/dot-terrain/meta.json": "3cea0c619686ecd9d5260234c1b69da516135f98b671bb3b7f2172cb09cb2c0f",
-    "taste:skills/taste-skill/assets/effects/dotted-globe/meta.json": "9923ca9dd570075fac42d26ef3b36b332e1bc809b2dc504f9b3d5c5bdcb7585a",
-    "taste:skills/taste-skill/assets/effects/duotone-grade/meta.json": "e99670e0f239d8acba00d662d5e80cc06ca86c8f9031c2a04e57eb0b1db2478e",
-    "taste:skills/taste-skill/assets/effects/edge-glow/meta.json": "4d61f7777d95c94e4562015f0151adbb2c90037a689c84860a7af11dcd455d1d",
-    "taste:skills/taste-skill/assets/effects/film-light-leak/meta.json": "c38e7eaabbdd1d5a423131546b832b9291affcbbb7ee777e0f99de97ae6f79fa",
-    "taste:skills/taste-skill/assets/effects/fluted-glass/meta.json": "7c88dc7e711989069bfc5a79273853b126ef825151111c9ea897dd8954e912cb",
+    "taste:skills/taste-skill/SKILL.md": "eb02bf1f1b24813f44bcf548d7036327dd0860379e2fc8699a2b1bbfb8c71e78",
+    "taste:skills/taste-skill/assets/effects/ascii-shade/meta.json": "2712430d3199466d08bd46705aa7b61cd45c284bcfb6136f15bc420d45522935",
+    "taste:skills/taste-skill/assets/effects/aurora-curtains/meta.json": "b465358cd54c143135a1d8d8bfd983364ff26d5a14f31b891fa9eeb5506bd129",
+    "taste:skills/taste-skill/assets/effects/bayer-dither/meta.json": "48aa70e1dbbcc97a9e7ba191ba9697fa5f04aa9d549a2c2fcb4677ed4becaf4e",
+    "taste:skills/taste-skill/assets/effects/caustics/meta.json": "af5dd7c0b318ec1829876faead4bc21c911ce17bb6b3eb7e449ed597bcd5d4cc",
+    "taste:skills/taste-skill/assets/effects/contour-lines/meta.json": "254229b77d44b12792e8384e1a36068a8a19393e3f96f0c3918f01324511b7c7",
+    "taste:skills/taste-skill/assets/effects/dot-terrain/meta.json": "c1be4caa2b91aca80c942289e21731ee216f9bddafe65993bdaa20fac019a8d3",
+    "taste:skills/taste-skill/assets/effects/dotted-globe/meta.json": "145eb6d9dfff34e753d05eb9789b3b432357778fb81e8c0071816cb3ea655dc7",
+    "taste:skills/taste-skill/assets/effects/duotone-grade/meta.json": "bf08d8d1a96497fc26dc5d6f3fdd6c8cfc0e8228b8a18e313500a945c7ad6fee",
+    "taste:skills/taste-skill/assets/effects/edge-glow/meta.json": "e570e6d4e5569eb9b5dd89f6e463459ae6bef4d6bcf69c34a312fa532e35cac4",
+    "taste:skills/taste-skill/assets/effects/film-light-leak/meta.json": "623c192d0aa92b734bcf378c39fa1318924b72b427efce938ded721b25dd09a9",
+    "taste:skills/taste-skill/assets/effects/fluted-glass/meta.json": "0fd65eb1db0c25809773f396eed3d05694e9ae6e30f1f8d3ce5e8d226ca5917e",
     "taste:skills/taste-skill/assets/effects/fx.js": "19e3af0f7c2963a70c3e0e114f599cb9525d1a69f5ebcda5acbd482ba2591374",
-    "taste:skills/taste-skill/assets/effects/god-rays/meta.json": "0e2e553eedb8d7c067a067d959aabf0027ebbb9266651d179fda7097bd96d116",
-    "taste:skills/taste-skill/assets/effects/gradient-mesh/meta.json": "11d9b964ea8c068464a44e113062730f6b9fe44b88dc62a792a4ec5ff8fb3363",
-    "taste:skills/taste-skill/assets/effects/grain-gradient/meta.json": "bda68353dd1da0d046d08f08e089175a58f281e42a63981fcdc0841fa5e8d55b",
-    "taste:skills/taste-skill/assets/effects/grid-pulse/meta.json": "5f94a69bddb22e9464937bb60802f3f6828b55c2272e160bdbab1516fc6ed657",
-    "taste:skills/taste-skill/assets/effects/halftone-screen/meta.json": "cbafec008401910421727d175729070ba99ff27135c9b318f942d500d2d2dfb4",
-    "taste:skills/taste-skill/assets/effects/line-engraving/meta.json": "54c3e1c8ae4ab11c37bf647b003a138ea4758d17edd5f68c17ffa357361276c7",
-    "taste:skills/taste-skill/assets/effects/orb-sphere/meta.json": "b6ed14ee7754b8c42eed9a82093a4f6cfa9f43972f36bc6fbfd3b05b5857abd9",
-    "taste:skills/taste-skill/assets/effects/painterly-landscape/meta.json": "60cfdde2a6c283178ef5fe55781f474320b20b017737c8fd8a4fba30534894d6",
-    "taste:skills/taste-skill/assets/effects/prism-dispersion/meta.json": "aabb75bfe763fffe5fce59d697cd0bfa9e9f353edbaff240710a5bba825407e9",
-    "taste:skills/taste-skill/assets/effects/ridgeline/meta.json": "15bcff1acc65ef57d6c3ecb7d5e325e177597e2a2b9e57c9edf37e357acf9ee7",
-    "taste:skills/taste-skill/assets/effects/ruled-grounds/meta.json": "266ff0db647b27df582b1315fa17f490212745ea3b6ccd76f3906bd7079f94fd",
-    "taste:skills/taste-skill/assets/effects/silk-folds/meta.json": "cdeda33bc59c4ad25a24053b5479024a44612a593fc2f35d73fbe5b65471d6b6",
-    "taste:skills/taste-skill/assets/effects/soft-light-bars/meta.json": "d57a11926a262cbd6e22fffb9909d23d780088a2c5557549877151b2a0c4d1f2",
-    "taste:skills/taste-skill/assets/effects/spotlight-cone/meta.json": "c6c90fbc1fac51b87e7b0de61ec9bf99a197ec7779723dc67ac35c56b4d047c4",
-    "taste:skills/taste-skill/assets/moments/index.json": "db86d14cfb013db307ce95c0a42467987b52e5004c56d40ac41e69a8ac8170fd",
-    "taste:skills/taste-skill/assets/photos/photos.json": "4e5108b4a1e6cf744dff5dc510c42109579b1181837c0feb6edab86960b8fadf",
-    "taste:skills/taste-skill/library/palettes.json": "96d594648249b2dff17addcd0e2965b0eee0cf2815ae68542add82a87d856d6d",
-    "taste:skills/taste-skill/library/type.json": "144be2adc366028ec2d380782e9150436f6bf5f1e4177159674c84435250d830",
-    "taste:skills/taste-skill/references/cards.md": "f70d8c41c55ff7e777b5ce51cbe61fee05c024b268c744beb53528ec8a4869a1",
-    "taste:skills/taste-skill/references/copy-moves.md": "6e5c7eb52ab5cbe61c07eb936c3d17d4432f02dbae2da1f1bbab5e9aef7b2400",
-    "taste:skills/taste-skill/references/copy-registers.md": "8e2e6d5b9ef09e38bfdd2f1c9a32796bd91c1f3f99c6c51abbbe89d99119d6fd",
-    "taste:skills/taste-skill/references/copy-tells.md": "e113d4f788f64e44e92cefa0823be4cf0662f2806ed87f91aa52d9cf8877d6ed",
-    "taste:skills/taste-skill/references/copy-voice.md": "3a287b8f10384229aa52e6d75480fddc377aafd05f7d0ee9d1a180d2ebf44e8a",
-    "taste:skills/taste-skill/references/copy.md": "607520bc4213e06e6635f4fa44915d3fb5482b5b2e3779faa0a5c9d2abcc9e69",
-    "taste:skills/taste-skill/references/layout-v4.md": "6316217db46993977700cf4203cc29f96cad0d7bf3a97e877241b1be0901fd19",
-    "taste:skills/taste-skill/references/motion.md": "d7bc6fe01cab8a1c1e921309291828c68f875a25907317279842cf306391c373",
-    "taste:skills/taste-skill/references/photos.md": "b115cafc205ee20f19e6e90d061d24d31460966f1bd4315fb3434ca2d560c33e",
-    "taste:skills/taste-skill/references/sections-library.md": "ce1c6bc27c41a3b49430a9ad3f06e02efd22471b869e4d3ea802a947ae6fb0c9",
-    "taste:skills/taste-skill/references/sections.md": "999cb82dba04d205052725e93a240fcb59be1c1d7ab31129a191eb6f4ee31e89",
-    "taste:skills/taste-skill/references/system.md": "f6bfbdb36b49c4584b4fd10ff24e9e97098bd93d09da3e08e8424500ee641d01",
-    "taste:skills/taste-skill/scripts/consistency.mjs": "080b835e99353f63650f8966813d735f142293119cd371c554b66a1effc5e3da",
-    "taste:skills/taste-skill/scripts/copy-lint.mjs": "1d9238959378867f24fdc232279c8526fe985aa09435d36ad745c0573b646bdb",
-    "taste:skills/taste-skill/scripts/photos.mjs": "aa949f12c078c744af3180cdde8629fbab5a4594e77160acf30272326053b18e",
-    "taste:skills/taste-skill/scripts/shoot.mjs": "183cde0444a7a17310e157c031f565d36d9b704afd0c9ce7aadde05d933647fd",
-    "taste:skills/taste-skill/scripts/start.mjs": "0aae0d87b7b43bf5543d456bed4029c6986e835143a32c6b05c51d89035029ee"
+    "taste:skills/taste-skill/assets/effects/god-rays/meta.json": "ceb3f02e62da3015d3f5d8fd7d2d9f3fa2fc8990f096f3a8feb265ddebb556ac",
+    "taste:skills/taste-skill/assets/effects/gradient-mesh/meta.json": "466737a14a02e8a47d3705c7d528199921c77a02f04de60a4211df39a3341961",
+    "taste:skills/taste-skill/assets/effects/grain-gradient/meta.json": "b68acd2bd9edd56a5228a461de4e2c27f809bf675e7a2bda4545daff6e6fdb16",
+    "taste:skills/taste-skill/assets/effects/grid-pulse/meta.json": "c5abc5bdcdfecd8ca24ba846810e71547c94c6c8cadb5e9debb2ed61af1def45",
+    "taste:skills/taste-skill/assets/effects/halftone-screen/meta.json": "3468b2db4053a919bfd09f21a6ab8d97730f935bcf7ca64bb96b20de9a643a79",
+    "taste:skills/taste-skill/assets/effects/line-engraving/meta.json": "a8f4b9dea77fb52d2d912d1667168bfe22e80a003b90a87e3551e347ec3c2c98",
+    "taste:skills/taste-skill/assets/effects/orb-sphere/meta.json": "69eca2f60097b8abca5245526e3aa3f2265e231da1ab4a6380f9f8b72a2a5543",
+    "taste:skills/taste-skill/assets/effects/painterly-landscape/meta.json": "6d49932b762ea088e2624c7b9fa19b961b5e1aeaf2a29fb58f905a2cc513c903",
+    "taste:skills/taste-skill/assets/effects/prism-dispersion/meta.json": "31a297003834bdbe2ca845195f7836d7189576aec549baee124119b7e3413be8",
+    "taste:skills/taste-skill/assets/effects/ridgeline/meta.json": "96849d1e0f3e74ed4052a1a58f920a97b522466802d265db2c42664f50b6d09e",
+    "taste:skills/taste-skill/assets/effects/ruled-grounds/meta.json": "5ce77836e6e8927d322b8331e4e502997d2f5c1a685419bf5699c8ea70a0df60",
+    "taste:skills/taste-skill/assets/effects/silk-folds/meta.json": "cf198892f57af2e5ffff64eee4d3e0e2763809eb1b3b03c334ff681d464d79ad",
+    "taste:skills/taste-skill/assets/effects/soft-light-bars/meta.json": "67b7eec053c0d4ddbe4fcbbc51a0a032533760e0cb4d48105009a80e930ac3bb",
+    "taste:skills/taste-skill/assets/effects/spotlight-cone/meta.json": "0db4c8f05623fab8637e083f69bd4a81490b43315767c713a3d8acfd9d3546d1",
+    "taste:skills/taste-skill/assets/layout/layout-check.js": "c7f8b138ed2b45b452e1bf72dedd9567b9e4ddf7cdde458bb941cdd9782017f9",
+    "taste:skills/taste-skill/assets/layout/motion-audit.js": "d1ccccf0b4d15642c450034e833fe28fbb0c4e62226e5345107ef86e8a7bb8f8",
+    "taste:skills/taste-skill/assets/layout/recent.mjs": "b63dfd2a894915b14c22455d7c27ec6ae2388b3c42c615d23bcb54e477cbf280",
+    "taste:skills/taste-skill/assets/moments/index.json": "1cd323f237e82a2c84aa63b15c5e66b7105ca26aa5ccb321f718082d70ef0d7b",
+    "taste:skills/taste-skill/assets/openings/index.json": "793eb1b7a42c0ba62cf456fd63bd17595614aeb08f67a617db010b84b261501d",
+    "taste:skills/taste-skill/assets/photos/photos.json": "172f4a2f7e1d72968ab0e563450d27c88001f93442a0856f662fadf0e64b4491",
+    "taste:skills/taste-skill/library/palettes.json": "0cc43dcf91b66fb4775dc5df8b4277c038d121c4f1a0d6c816aff2df295e4245",
+    "taste:skills/taste-skill/library/stories.json": "ba95106b89b7c81f4eca7e4fdafa51898627c0a3bd50bc27c989f0d80605197b",
+    "taste:skills/taste-skill/library/type.json": "a3a334ec8e8a97edadab8975a7927865e6b28790904ae6323dabfba651191d85",
+    "taste:skills/taste-skill/references/cards.md": "2a98e5f77fbaf6e33331dd36c8fd170d89010061b29c565162be44e15b0be0fe",
+    "taste:skills/taste-skill/references/copy-moves.md": "a08cfc45301a0b16d3307baa6987c631d090c70d3a50610e5e33fc19ed290ff0",
+    "taste:skills/taste-skill/references/copy-registers.md": "5ae053231c0c96a361a122975e40c35a62b93d56d3acbd78e3598de8ca2475f5",
+    "taste:skills/taste-skill/references/copy-tells.md": "e39fc654b97cabb9c8a2dcf7db81d555dfae945b6ba78b4d24dfe15d22f1481c",
+    "taste:skills/taste-skill/references/copy-voice.md": "d1a8222176087849d0252e20af02540c3115dff6488ba0f6a353b41e5cac275e",
+    "taste:skills/taste-skill/references/copy.md": "7e26e4a13cf19b3cb908f804237683246d74b532fd3bf73f30184d3d214c6f60",
+    "taste:skills/taste-skill/references/layout-v4.md": "7ffab68eaf93090b7e8696f17d1db0523d289dce2dbb48ab5b3800323e7c8e28",
+    "taste:skills/taste-skill/references/motion.md": "dcb607e2255ad0979abd3ae4840eaedb4396b1661bb3004ff66667b807821cf2",
+    "taste:skills/taste-skill/references/photos.md": "ec9b2e5b1afab0ef08303fb97e13c3618e96301100574475a72d4602678616a7",
+    "taste:skills/taste-skill/references/sections-library.md": "71a64035d9bc73ed3dd05066579f001fdcd9b53cd56d78ef98fc199e68a1ca97",
+    "taste:skills/taste-skill/references/sections.md": "5bed50ad0fb449d77a1e5d1ccbb05fcb2195273fb3aac201af382d9c5360ce7e",
+    "taste:skills/taste-skill/references/system.md": "18a5a8a104488dcb258b4e88332b75c6826ec55fe3d3c1674b5646d2023a1ae4",
+    "taste:skills/taste-skill/references/writing.md": "a9515fed522dd10f750ca37c533b3e6d490365561cbd63fcdc1c0e5700f6b43d",
+    "taste:skills/taste-skill/scripts/ask-outcome.mjs": "a68c92a9529ae9bdb3f6a0b4c4e72924fc257c2414c7987ae7da41ac2552f09d",
+    "taste:skills/taste-skill/scripts/choice-check.mjs": "6cf16ad13f16c407b0689f8542161a68e681742ba1a552fdff0844fcd06843c5",
+    "taste:skills/taste-skill/scripts/consistency.mjs": "27c0ea1b8d0c8fe69853fc047f0c9c3c446177fc4b1cedcce63ce821975c52e8",
+    "taste:skills/taste-skill/scripts/copy-lint.mjs": "fe1007fd317a664bc065e5763f47bd58f917842e8652c4d6e4fd4d8bb8a145e2",
+    "taste:skills/taste-skill/scripts/craft-checks.mjs": "0bef6dc798f93c54c563b135b3876a6e079550dca59be97d0aaf6bb67f0d2538",
+    "taste:skills/taste-skill/scripts/finish-checks.mjs": "185de9678f21b1173dc32d44adf0394232cfc3fed248fb208c510dce16575773",
+    "taste:skills/taste-skill/scripts/heading-copy.mjs": "e7636ebb89d04fb33696643ce08bf436a64591d03f38822a1cfe2bb68177490b",
+    "taste:skills/taste-skill/scripts/image-size.mjs": "8013ca3bf3323de1cec835600963315ff9f338e8a42f21652b29daf197a1c592",
+    "taste:skills/taste-skill/scripts/lib/browser.mjs": "840dc3d0ca886ef5b76683ab8c16eb041bffd1854440aa107f2269114de31e4b",
+    "taste:skills/taste-skill/scripts/lib/calm-colour.mjs": "21c8122b10125b4dc6626fd7b8c7012d05063cbf76193f7a1e61e49a6ca879be",
+    "taste:skills/taste-skill/scripts/lib/close-callback.mjs": "37b5157d9f91ea194736e4554acc77188e39c09fed794ef372d609b82368980a",
+    "taste:skills/taste-skill/scripts/lib/composed.mjs": "31d4e863f9f86c4ff277d3fb6efb8d09e24f12b814b326ddaefc1a7915cbd505",
+    "taste:skills/taste-skill/scripts/lib/deadline.mjs": "394c7338e892f93668a73fb2ab6d6ad9d1f35187535482c21290164eb70ecad7",
+    "taste:skills/taste-skill/scripts/lib/display-name.mjs": "25e70ee3ae06a522142c7ce87ae7b1b8827be15f7c24014f82dd925d43ae5226",
+    "taste:skills/taste-skill/scripts/lib/files.mjs": "9d9f5a7870c805eabc9a67d7b6a799f2d6f77f54be949eaa6edb861c3f9efb4b",
+    "taste:skills/taste-skill/scripts/lib/headline-list.mjs": "e9b56638f857555fcd4900eb7a31ce5a93bfa8b7c3d06a417da31d83fdc15a5b",
+    "taste:skills/taste-skill/scripts/lib/help.mjs": "a637bc5f5c0f22cdfdcd56fa6dc4ccee06f2a65eee8a538a3851fca6ca2f17ff",
+    "taste:skills/taste-skill/scripts/lib/kit-manifest.mjs": "2cb1a3a16c0d28133ada6524d86cfb4e7dfe2e55b0d25bed681f8e8818586768",
+    "taste:skills/taste-skill/scripts/lib/motion-stage.mjs": "638ebd9e45bb50944d5e1ebfa1bde6bb5eb45989575cd1e5e1330f18773a9328",
+    "taste:skills/taste-skill/scripts/lib/named-items.mjs": "685143fdbedc28ccaecc4f3b004e66e5401be8250195f05369eed00598d94f52",
+    "taste:skills/taste-skill/scripts/lib/net.mjs": "132c29fcb6cac55d3496e730b2ed345ae433df9a1e171e2dded5837bf52e288f",
+    "taste:skills/taste-skill/scripts/lib/parts.mjs": "4f6abaf55cac75fdef00243982afcf5327232092056cc11a0a93143fe2f93879",
+    "taste:skills/taste-skill/scripts/lib/pattern-check.mjs": "bc24b7a836d45a032ee4ca3178b967523702fd2d773c9481d4bf903793e3056c",
+    "taste:skills/taste-skill/scripts/lib/photo-band.mjs": "315669627ed65e610a5fec54a22687174ee0ad194bf6a7857c6378defa3350cf",
+    "taste:skills/taste-skill/scripts/lib/photo-grade.mjs": "07aa8374fb5b3e98f4ba1f3fae3a1e723306fbd685eb4ec107891ba3a3538ff8",
+    "taste:skills/taste-skill/scripts/lib/photo-pair.mjs": "eb4c51333201de746f2ccedc0d67f09c8303f58a70eebecb9fe10edb78e3d590",
+    "taste:skills/taste-skill/scripts/lib/photo-subject.mjs": "80558cece70ade118acd029e5665bf74efd0f7d7b008044efd6b927ae249928e",
+    "taste:skills/taste-skill/scripts/lib/proc.mjs": "bde9cba80d415ce32177a2f71fb820159a0d2d22609fae5807918802e84e0e4c",
+    "taste:skills/taste-skill/scripts/lib/scene-stage.mjs": "d40a7fb012a0b7109ef8c7f1f31c879eb4517d5e09e1b5cfc294affe0a484e49",
+    "taste:skills/taste-skill/scripts/lib/serve.mjs": "f91597166a9b30d4baffc64865d1f2993d0eabced5ba790f37bb8a57c46f49b1",
+    "taste:skills/taste-skill/scripts/lib/shader-templates.mjs": "9063e175802eb89bac0b714dc06c4230137e218fa1079484ac02f042d487b71b",
+    "taste:skills/taste-skill/scripts/lib/study-measure.mjs": "83a31913c29006c4455477dd9eb5d9b5544f8cb7c60cf273cc0ecf229ed16612",
+    "taste:skills/taste-skill/scripts/moments.mjs": "20a07617ed7f99e9ecb9c6767be6a97bfd167415a38248b876b3b279ea0f76ac",
+    "taste:skills/taste-skill/scripts/openings.mjs": "9a48a96fe26c6bd245a3d5c847ad8f8d6d3c86c1280b320deb9da8275918c4ed",
+    "taste:skills/taste-skill/scripts/page-rhythm.mjs": "947927cad75997cc189583a6b81db8b17a93d6a772c08e8d1d397259d6052a5a",
+    "taste:skills/taste-skill/scripts/part-fixtures.mjs": "fe914d36b86b1ce608b184a4007e9e40140a523176f5feca58a45037467eb654",
+    "taste:skills/taste-skill/scripts/photos.mjs": "7add1259482d7dce21dc5b051e9e4f27bc7f276ad80c5d6d253ad33f8ba669d9",
+    "taste:skills/taste-skill/scripts/picture-phone-checks.mjs": "8b7b685c80036c629e927c689eddc424ae382ea1a5db16315eccb59d6ab67550",
+    "taste:skills/taste-skill/scripts/place-address.mjs": "539dd01ca9bef060ddb85b64a66b47a2ca06b8d02c541eb3388b9f9af84d6b2d",
+    "taste:skills/taste-skill/scripts/rule-checks.mjs": "d6ffaa7286f6359e59d7578b65f625c4a0a7ee071a57d3100cad3075d35ee4d5",
+    "taste:skills/taste-skill/scripts/screen-checks.mjs": "ee8c6302c3a99b00d7569fa92d099ecae622d9b829794ab359420a3a805794b9",
+    "taste:skills/taste-skill/scripts/shoot.mjs": "a3f42fd55743c6255a3378d2278b91d92d17b4b09b205f35fd7756f1e56bf8f4",
+    "taste:skills/taste-skill/scripts/slip-checks.mjs": "0609bfc2f3f342db03531d097f7e76cef07f499ebff64f7b6b0e5543c98c6487",
+    "taste:skills/taste-skill/scripts/start.mjs": "1300adb872375dddd8decb4f88fcc121d0d67781f78af83894f21cf8ae84bedf",
+    "taste:skills/taste-skill/scripts/still-finish.mjs": "08e043d546e5a79d7936ce537ad89414114bdfbb6ca76efb043a3498a0d4fcfa",
+    "taste:skills/taste-skill/scripts/story-check.mjs": "2d8b6dba7126c4dd4acee017494d727dd08795f80e8b391fa54f1010d7ee8e46",
+    "taste:skills/taste-skill/scripts/study-checks.mjs": "bf4db76c65d64d55f6ebc0aee4f1c3b58d944e157d65f89154f6e1f487ebde45"
   },
   "artifacts": {
     "plugins/taste-impeccable/skills/design-frontend/references/impeccable/cognitive-load.md": {
@@ -274,148 +370,292 @@
       "sha256": "40e98f7826f22f030c12b67113870f41df3838ff3fec79a44a2ffb7de1808134"
     },
     "plugins/taste-impeccable/skills/design-frontend/references/taste/assets/effects/ascii-shade/meta.json": {
-      "sha256": "b2af7c7d4535633af94428aa33939797ad0a6050233fdad15139fca2475633cd"
+      "sha256": "2712430d3199466d08bd46705aa7b61cd45c284bcfb6136f15bc420d45522935"
     },
     "plugins/taste-impeccable/skills/design-frontend/references/taste/assets/effects/aurora-curtains/meta.json": {
-      "sha256": "e5b5a0b7aa8a34d5406d64030385bcc739ea9a70eb328e049408b85334e81f7b"
+      "sha256": "b465358cd54c143135a1d8d8bfd983364ff26d5a14f31b891fa9eeb5506bd129"
     },
     "plugins/taste-impeccable/skills/design-frontend/references/taste/assets/effects/bayer-dither/meta.json": {
-      "sha256": "7030d442fbfe6a34b53d55dfeb42c3d6aff3d20268f8b4286e6b3cca6bb8aeaa"
+      "sha256": "48aa70e1dbbcc97a9e7ba191ba9697fa5f04aa9d549a2c2fcb4677ed4becaf4e"
     },
     "plugins/taste-impeccable/skills/design-frontend/references/taste/assets/effects/caustics/meta.json": {
-      "sha256": "de0512a2103564f2dde47d22cfe9a03602370216ea16a24ca746dd93bcc52309"
+      "sha256": "af5dd7c0b318ec1829876faead4bc21c911ce17bb6b3eb7e449ed597bcd5d4cc"
     },
     "plugins/taste-impeccable/skills/design-frontend/references/taste/assets/effects/contour-lines/meta.json": {
-      "sha256": "b6304ab285dfc2db8d47e9b0aeeaa9b4e848a70d44eabb4243b7a25a91af1264"
+      "sha256": "254229b77d44b12792e8384e1a36068a8a19393e3f96f0c3918f01324511b7c7"
     },
     "plugins/taste-impeccable/skills/design-frontend/references/taste/assets/effects/dot-terrain/meta.json": {
-      "sha256": "3cea0c619686ecd9d5260234c1b69da516135f98b671bb3b7f2172cb09cb2c0f"
+      "sha256": "c1be4caa2b91aca80c942289e21731ee216f9bddafe65993bdaa20fac019a8d3"
     },
     "plugins/taste-impeccable/skills/design-frontend/references/taste/assets/effects/dotted-globe/meta.json": {
-      "sha256": "9923ca9dd570075fac42d26ef3b36b332e1bc809b2dc504f9b3d5c5bdcb7585a"
+      "sha256": "145eb6d9dfff34e753d05eb9789b3b432357778fb81e8c0071816cb3ea655dc7"
     },
     "plugins/taste-impeccable/skills/design-frontend/references/taste/assets/effects/duotone-grade/meta.json": {
-      "sha256": "e99670e0f239d8acba00d662d5e80cc06ca86c8f9031c2a04e57eb0b1db2478e"
+      "sha256": "bf08d8d1a96497fc26dc5d6f3fdd6c8cfc0e8228b8a18e313500a945c7ad6fee"
     },
     "plugins/taste-impeccable/skills/design-frontend/references/taste/assets/effects/edge-glow/meta.json": {
-      "sha256": "4d61f7777d95c94e4562015f0151adbb2c90037a689c84860a7af11dcd455d1d"
+      "sha256": "e570e6d4e5569eb9b5dd89f6e463459ae6bef4d6bcf69c34a312fa532e35cac4"
     },
     "plugins/taste-impeccable/skills/design-frontend/references/taste/assets/effects/film-light-leak/meta.json": {
-      "sha256": "c38e7eaabbdd1d5a423131546b832b9291affcbbb7ee777e0f99de97ae6f79fa"
+      "sha256": "623c192d0aa92b734bcf378c39fa1318924b72b427efce938ded721b25dd09a9"
     },
     "plugins/taste-impeccable/skills/design-frontend/references/taste/assets/effects/fluted-glass/meta.json": {
-      "sha256": "7c88dc7e711989069bfc5a79273853b126ef825151111c9ea897dd8954e912cb"
+      "sha256": "0fd65eb1db0c25809773f396eed3d05694e9ae6e30f1f8d3ce5e8d226ca5917e"
     },
     "plugins/taste-impeccable/skills/design-frontend/references/taste/assets/effects/fx.js": {
-      "sha256": "db8e4504dedac472163fe382ba3c5e5847e716a0925354f2c9c6a11056716ab8"
+      "sha256": "785785cf64b40db909d32d083a32bc84290c9cb1e6ae05cc089ec2d91af87417"
     },
     "plugins/taste-impeccable/skills/design-frontend/references/taste/assets/effects/god-rays/meta.json": {
-      "sha256": "0e2e553eedb8d7c067a067d959aabf0027ebbb9266651d179fda7097bd96d116"
+      "sha256": "ceb3f02e62da3015d3f5d8fd7d2d9f3fa2fc8990f096f3a8feb265ddebb556ac"
     },
     "plugins/taste-impeccable/skills/design-frontend/references/taste/assets/effects/gradient-mesh/meta.json": {
-      "sha256": "11d9b964ea8c068464a44e113062730f6b9fe44b88dc62a792a4ec5ff8fb3363"
+      "sha256": "466737a14a02e8a47d3705c7d528199921c77a02f04de60a4211df39a3341961"
     },
     "plugins/taste-impeccable/skills/design-frontend/references/taste/assets/effects/grain-gradient/meta.json": {
-      "sha256": "bda68353dd1da0d046d08f08e089175a58f281e42a63981fcdc0841fa5e8d55b"
+      "sha256": "b68acd2bd9edd56a5228a461de4e2c27f809bf675e7a2bda4545daff6e6fdb16"
     },
     "plugins/taste-impeccable/skills/design-frontend/references/taste/assets/effects/grid-pulse/meta.json": {
-      "sha256": "5f94a69bddb22e9464937bb60802f3f6828b55c2272e160bdbab1516fc6ed657"
+      "sha256": "c5abc5bdcdfecd8ca24ba846810e71547c94c6c8cadb5e9debb2ed61af1def45"
     },
     "plugins/taste-impeccable/skills/design-frontend/references/taste/assets/effects/halftone-screen/meta.json": {
-      "sha256": "cbafec008401910421727d175729070ba99ff27135c9b318f942d500d2d2dfb4"
+      "sha256": "3468b2db4053a919bfd09f21a6ab8d97730f935bcf7ca64bb96b20de9a643a79"
     },
     "plugins/taste-impeccable/skills/design-frontend/references/taste/assets/effects/line-engraving/meta.json": {
-      "sha256": "54c3e1c8ae4ab11c37bf647b003a138ea4758d17edd5f68c17ffa357361276c7"
+      "sha256": "a8f4b9dea77fb52d2d912d1667168bfe22e80a003b90a87e3551e347ec3c2c98"
     },
     "plugins/taste-impeccable/skills/design-frontend/references/taste/assets/effects/orb-sphere/meta.json": {
-      "sha256": "b6ed14ee7754b8c42eed9a82093a4f6cfa9f43972f36bc6fbfd3b05b5857abd9"
+      "sha256": "69eca2f60097b8abca5245526e3aa3f2265e231da1ab4a6380f9f8b72a2a5543"
     },
     "plugins/taste-impeccable/skills/design-frontend/references/taste/assets/effects/painterly-landscape/meta.json": {
-      "sha256": "60cfdde2a6c283178ef5fe55781f474320b20b017737c8fd8a4fba30534894d6"
+      "sha256": "6d49932b762ea088e2624c7b9fa19b961b5e1aeaf2a29fb58f905a2cc513c903"
     },
     "plugins/taste-impeccable/skills/design-frontend/references/taste/assets/effects/prism-dispersion/meta.json": {
-      "sha256": "aabb75bfe763fffe5fce59d697cd0bfa9e9f353edbaff240710a5bba825407e9"
+      "sha256": "31a297003834bdbe2ca845195f7836d7189576aec549baee124119b7e3413be8"
     },
     "plugins/taste-impeccable/skills/design-frontend/references/taste/assets/effects/ridgeline/meta.json": {
-      "sha256": "15bcff1acc65ef57d6c3ecb7d5e325e177597e2a2b9e57c9edf37e357acf9ee7"
+      "sha256": "96849d1e0f3e74ed4052a1a58f920a97b522466802d265db2c42664f50b6d09e"
     },
     "plugins/taste-impeccable/skills/design-frontend/references/taste/assets/effects/ruled-grounds/meta.json": {
-      "sha256": "266ff0db647b27df582b1315fa17f490212745ea3b6ccd76f3906bd7079f94fd"
+      "sha256": "5ce77836e6e8927d322b8331e4e502997d2f5c1a685419bf5699c8ea70a0df60"
     },
     "plugins/taste-impeccable/skills/design-frontend/references/taste/assets/effects/silk-folds/meta.json": {
-      "sha256": "cdeda33bc59c4ad25a24053b5479024a44612a593fc2f35d73fbe5b65471d6b6"
+      "sha256": "cf198892f57af2e5ffff64eee4d3e0e2763809eb1b3b03c334ff681d464d79ad"
     },
     "plugins/taste-impeccable/skills/design-frontend/references/taste/assets/effects/soft-light-bars/meta.json": {
-      "sha256": "d57a11926a262cbd6e22fffb9909d23d780088a2c5557549877151b2a0c4d1f2"
+      "sha256": "67b7eec053c0d4ddbe4fcbbc51a0a032533760e0cb4d48105009a80e930ac3bb"
     },
     "plugins/taste-impeccable/skills/design-frontend/references/taste/assets/effects/spotlight-cone/meta.json": {
-      "sha256": "c6c90fbc1fac51b87e7b0de61ec9bf99a197ec7779723dc67ac35c56b4d047c4"
+      "sha256": "0db4c8f05623fab8637e083f69bd4a81490b43315767c713a3d8acfd9d3546d1"
+    },
+    "plugins/taste-impeccable/skills/design-frontend/references/taste/assets/layout/layout-check.js": {
+      "sha256": "098885263100df231b145d50c6dff9970be60b33bfe9174c99a13ca001159ecf"
+    },
+    "plugins/taste-impeccable/skills/design-frontend/references/taste/assets/layout/motion-audit.js": {
+      "sha256": "42838a7b1478938ba1c64f4d894e548bc8c35f9929123c5d31848be481866017"
+    },
+    "plugins/taste-impeccable/skills/design-frontend/references/taste/assets/layout/recent.mjs": {
+      "sha256": "1a9e29707d2b284299c90ea2ea365d887b8e1e37a6adeaaf9083dd3938f120f8"
     },
     "plugins/taste-impeccable/skills/design-frontend/references/taste/assets/moments/index.json": {
-      "sha256": "db86d14cfb013db307ce95c0a42467987b52e5004c56d40ac41e69a8ac8170fd"
+      "sha256": "1cd323f237e82a2c84aa63b15c5e66b7105ca26aa5ccb321f718082d70ef0d7b"
+    },
+    "plugins/taste-impeccable/skills/design-frontend/references/taste/assets/openings/index.json": {
+      "sha256": "793eb1b7a42c0ba62cf456fd63bd17595614aeb08f67a617db010b84b261501d"
     },
     "plugins/taste-impeccable/skills/design-frontend/references/taste/assets/photos/photos.json": {
-      "sha256": "4e5108b4a1e6cf744dff5dc510c42109579b1181837c0feb6edab86960b8fadf"
+      "sha256": "172f4a2f7e1d72968ab0e563450d27c88001f93442a0856f662fadf0e64b4491"
     },
     "plugins/taste-impeccable/skills/design-frontend/references/taste/guide.md": {
-      "sha256": "0030c24cebc14f6a80babfe21ac7b3681c1b0fd93ad29d12006cc3e3ba188c03"
+      "sha256": "0852475545d013783b8367a014b04112dcee7ff24d8bb30500b4c0cd054dfc6c"
     },
     "plugins/taste-impeccable/skills/design-frontend/references/taste/library/palettes.json": {
-      "sha256": "96d594648249b2dff17addcd0e2965b0eee0cf2815ae68542add82a87d856d6d"
+      "sha256": "0cc43dcf91b66fb4775dc5df8b4277c038d121c4f1a0d6c816aff2df295e4245"
+    },
+    "plugins/taste-impeccable/skills/design-frontend/references/taste/library/stories.json": {
+      "sha256": "ba95106b89b7c81f4eca7e4fdafa51898627c0a3bd50bc27c989f0d80605197b"
     },
     "plugins/taste-impeccable/skills/design-frontend/references/taste/library/type.json": {
-      "sha256": "144be2adc366028ec2d380782e9150436f6bf5f1e4177159674c84435250d830"
+      "sha256": "a3a334ec8e8a97edadab8975a7927865e6b28790904ae6323dabfba651191d85"
     },
     "plugins/taste-impeccable/skills/design-frontend/references/taste/references/cards.md": {
-      "sha256": "292b2339ddf85dce1c241c26166ef4283a94416ae84afff5e08b2b7bebc9d5ad"
+      "sha256": "4d7ac6840b8efdcea19e04ee6f1cc9ddf2798f065cc857870a85f59e808b3309"
     },
     "plugins/taste-impeccable/skills/design-frontend/references/taste/references/copy-moves.md": {
-      "sha256": "f33797449631dcd523b1d8cd356078758ffbc0cf5f354230fb8d6fcff843f9c6"
+      "sha256": "b11008f22b2598e7023d07faf872a046dfed00c19c42ce61e19b1fe8cffd0ef0"
     },
     "plugins/taste-impeccable/skills/design-frontend/references/taste/references/copy-registers.md": {
-      "sha256": "5eb70514bd4848d4c46e7baa32ff8c3b9c2bc8238a929d1def48fadf95cd5994"
+      "sha256": "24f5371080db5a22410da4c93a83950f78826d9f63d92b61accb8a81fef53915"
     },
     "plugins/taste-impeccable/skills/design-frontend/references/taste/references/copy-tells.md": {
-      "sha256": "ab4fb54fdade062db0864265dbb9e83de6ece49b05a518eaf86d79630fce724f"
+      "sha256": "21f0a0109362436023a4cccf9140da64a9712ad8d152de28962e0e21ed740571"
     },
     "plugins/taste-impeccable/skills/design-frontend/references/taste/references/copy-voice.md": {
-      "sha256": "0d72dabc04a8c0a8d8408ce3d697e2aaead3ced6a1dac288fa46ad5306f8955d"
+      "sha256": "c1664f33473e12d2b9e4c9d811e5c9924a5d9b8e8f67bee537368f2ae10e46e8"
     },
     "plugins/taste-impeccable/skills/design-frontend/references/taste/references/copy.md": {
-      "sha256": "74969a08f74ed73f28389879cf912961c56b2f2ea8c919c1b75ccf81421059ee"
+      "sha256": "421cc1ebdb11583994cab9ae607da66586a6442dce506220a47b9aa2f7b4d677"
     },
     "plugins/taste-impeccable/skills/design-frontend/references/taste/references/layout-v4.md": {
-      "sha256": "5e9fbfaf35b2b0e3cee8ecf470fd7e09da1423a50a785760c31e84986c26cc8d"
+      "sha256": "b19b9b86f0f11cdcab06916e7cfd05aa7f6023b13f300ce17a84bbc196e7af97"
     },
     "plugins/taste-impeccable/skills/design-frontend/references/taste/references/motion.md": {
-      "sha256": "0431dc3f45f3a684ac41b15a4ea9b9e41a8991e303085086a94ee30b945e3b60"
+      "sha256": "f7416264809565dba7ef99f5e9f24f7e06d96f431ab95cfdfef34fc2c3c68dd5"
     },
     "plugins/taste-impeccable/skills/design-frontend/references/taste/references/photos.md": {
-      "sha256": "e04b114d0a6f72bcb95fea28c60e6bac18da4bc8d35794d17cb78dda8f4924de"
+      "sha256": "5c8b1cb320a0fb36b689856637dfdd9f3fac71b118748c92fc96528f9045ab13"
     },
     "plugins/taste-impeccable/skills/design-frontend/references/taste/references/sections-library.md": {
-      "sha256": "33e0a8dd705f08242dedb1fa418512bb942b31c879229edfe25e5888d2914c2a"
+      "sha256": "8671dba7e1cb62af95ba9e8baaf3ab10d97d092eec0d9e139db19df7ef6d7e49"
     },
     "plugins/taste-impeccable/skills/design-frontend/references/taste/references/sections.md": {
-      "sha256": "fbc781a653a0f4bda82a566a9efdab8a1c429416050ce97a65983f7e38e09532"
+      "sha256": "86850aa577a8e78e91ccdce5161e9e7f6392462c8d4c01aaad162ac00eb1de55"
     },
     "plugins/taste-impeccable/skills/design-frontend/references/taste/references/system.md": {
-      "sha256": "b463e300b8fe1d58a86dd8826ddda1e057f3b4a33ba359361431aafb070e51b7"
+      "sha256": "240ba3c476d62dd043ca6a2fa7c40e4cf2e3be84aa91e89b54b4cc2321efaf9d"
+    },
+    "plugins/taste-impeccable/skills/design-frontend/references/taste/references/writing.md": {
+      "sha256": "1e1967dab9996df0bfcd7b3abec8e0f973774df09835aa4c55c1319253699baa"
+    },
+    "plugins/taste-impeccable/skills/design-frontend/references/taste/scripts/ask-outcome.mjs": {
+      "sha256": "fa0fc82a35370a552bb2770391341615f0a460006570af105604db7d78976b16"
+    },
+    "plugins/taste-impeccable/skills/design-frontend/references/taste/scripts/choice-check.mjs": {
+      "sha256": "94d5b4bc853cfe27b73e44fdbb180be77a7af7cf59a36e59281003817172a568"
     },
     "plugins/taste-impeccable/skills/design-frontend/references/taste/scripts/consistency.mjs": {
-      "sha256": "94c3b7deb35fea09c57bce267357ea89092ac9dbb8c883a52395ed5ea5684c80"
+      "sha256": "05262915529216b26958ed7d455bbe74f58669ced7d07882531a03ad26471257"
     },
     "plugins/taste-impeccable/skills/design-frontend/references/taste/scripts/copy-lint.mjs": {
-      "sha256": "291ca631f83c0326cf40e0c6b282b0d64ec25d29560789870d1285ba1c1509b3"
+      "sha256": "a26ac94c801329b0bf2a77998ea5946fe5917a8885e91c0767f6f60ea481173b"
+    },
+    "plugins/taste-impeccable/skills/design-frontend/references/taste/scripts/craft-checks.mjs": {
+      "sha256": "85570d7790382c5ea5fdf26ace9b73d4f5d08dc3b13e85f0b87088b49d5ad3a3"
+    },
+    "plugins/taste-impeccable/skills/design-frontend/references/taste/scripts/finish-checks.mjs": {
+      "sha256": "4e1af8d241e6ccbf5b820167be4efb8d469d310db095bf49cce54423dd30b773"
+    },
+    "plugins/taste-impeccable/skills/design-frontend/references/taste/scripts/heading-copy.mjs": {
+      "sha256": "0ed7c3910e7870d347ef583ca29d6733042bf2bf71ef8e1ce96f0e556cb19d78"
+    },
+    "plugins/taste-impeccable/skills/design-frontend/references/taste/scripts/image-size.mjs": {
+      "sha256": "c4c61ae22a885f99ab10f2ddc12d7873f530fafdc448ccfb283196bf23d1baad"
+    },
+    "plugins/taste-impeccable/skills/design-frontend/references/taste/scripts/lib/browser.mjs": {
+      "sha256": "4a2416f78225f6495baee7359e6d1aec11e3753f5e626f0813862c083f82ece8"
+    },
+    "plugins/taste-impeccable/skills/design-frontend/references/taste/scripts/lib/calm-colour.mjs": {
+      "sha256": "0b6cddb4096b8b90a2049bdf967ea85d7e16846a20a2c18369359dc608a862c1"
+    },
+    "plugins/taste-impeccable/skills/design-frontend/references/taste/scripts/lib/close-callback.mjs": {
+      "sha256": "e65a1d7034b86dd531eef6d15590ef8bc69168b03327530726fbcf57595d9889"
+    },
+    "plugins/taste-impeccable/skills/design-frontend/references/taste/scripts/lib/composed.mjs": {
+      "sha256": "e7e43c5cdd734095a048c79e2d8d93dd684e533066a62e595532c82f6cf591f4"
+    },
+    "plugins/taste-impeccable/skills/design-frontend/references/taste/scripts/lib/deadline.mjs": {
+      "sha256": "28c3a6a22cf56955b3e9d49e71f8b63205689368e751b3fe4f688fcb2297627f"
+    },
+    "plugins/taste-impeccable/skills/design-frontend/references/taste/scripts/lib/display-name.mjs": {
+      "sha256": "576b3878a23c934e83150e8da5fc33fdf5b5f869dcbb55ca7766366811543726"
+    },
+    "plugins/taste-impeccable/skills/design-frontend/references/taste/scripts/lib/files.mjs": {
+      "sha256": "738acdace67e9d8f5e59916762601f33540dec2c2e613870617d1af6813be960"
+    },
+    "plugins/taste-impeccable/skills/design-frontend/references/taste/scripts/lib/headline-list.mjs": {
+      "sha256": "5ba5903d387abb2dfc8d7920613d7aee8d7089fb74caca3e319b500149387ad2"
+    },
+    "plugins/taste-impeccable/skills/design-frontend/references/taste/scripts/lib/help.mjs": {
+      "sha256": "5342de5ca9de02b727110d3e25f8b5ae962605ce77a27936bc9836d7280cda3b"
+    },
+    "plugins/taste-impeccable/skills/design-frontend/references/taste/scripts/lib/kit-manifest.mjs": {
+      "sha256": "46f570584af4f3c9dbef210a24879ccb93a5919a0f8f1cdc14049944c331ae89"
+    },
+    "plugins/taste-impeccable/skills/design-frontend/references/taste/scripts/lib/motion-stage.mjs": {
+      "sha256": "2e45cb765552722db110debe9703d81b12da051a30a6645a8bee03ec7f7ec30b"
+    },
+    "plugins/taste-impeccable/skills/design-frontend/references/taste/scripts/lib/named-items.mjs": {
+      "sha256": "230a974749dad795cdcc25a35f9317f67a72311c82f4156721242ed509ad42cf"
+    },
+    "plugins/taste-impeccable/skills/design-frontend/references/taste/scripts/lib/net.mjs": {
+      "sha256": "435ce3c90df878f2d6a6fe9621d398fe8aa9bcdde4abe2d854464402d17869ec"
+    },
+    "plugins/taste-impeccable/skills/design-frontend/references/taste/scripts/lib/parts.mjs": {
+      "sha256": "d5f72744357d6654639d322bf97bbaea9eb14665298a3b41d4547ec1924faf02"
+    },
+    "plugins/taste-impeccable/skills/design-frontend/references/taste/scripts/lib/pattern-check.mjs": {
+      "sha256": "94902dbcd86c38743293ade3c7d37a8d86534b25c594babe2334877f25302fbd"
+    },
+    "plugins/taste-impeccable/skills/design-frontend/references/taste/scripts/lib/photo-band.mjs": {
+      "sha256": "f4efd3017c349a0b6bb8ff6584275c38efeb4f66a7647d1c35425d1e4de1025c"
+    },
+    "plugins/taste-impeccable/skills/design-frontend/references/taste/scripts/lib/photo-grade.mjs": {
+      "sha256": "c75675dca873016d23ed44338f104f075cfb3ee0f987a8c4a2569e2718a56716"
+    },
+    "plugins/taste-impeccable/skills/design-frontend/references/taste/scripts/lib/photo-pair.mjs": {
+      "sha256": "b3bb04f109a8b70dd11b05975b09e6704cccccb8af42fffa39fa0037e2d80028"
+    },
+    "plugins/taste-impeccable/skills/design-frontend/references/taste/scripts/lib/photo-subject.mjs": {
+      "sha256": "e5be7de983528485dbca6276075e9817459767463f0a910a73d608274e26feeb"
+    },
+    "plugins/taste-impeccable/skills/design-frontend/references/taste/scripts/lib/proc.mjs": {
+      "sha256": "49507632f8422fc181a317dbaf1bfeb7c6e6e58809b38740a6fc25478fb24041"
+    },
+    "plugins/taste-impeccable/skills/design-frontend/references/taste/scripts/lib/scene-stage.mjs": {
+      "sha256": "1b4b195773827e893eaf55d9ba6d9698f52c930b261138800c57b6aad690075d"
+    },
+    "plugins/taste-impeccable/skills/design-frontend/references/taste/scripts/lib/serve.mjs": {
+      "sha256": "8b3d1d1823a225b147ad91f42953f25988d0b53ec5f9c118ddff181527db0763"
+    },
+    "plugins/taste-impeccable/skills/design-frontend/references/taste/scripts/lib/shader-templates.mjs": {
+      "sha256": "0fc9b2ecab0677041ceb74ac2b51faa7114db760641a4487e86d0c3420281d74"
+    },
+    "plugins/taste-impeccable/skills/design-frontend/references/taste/scripts/lib/study-measure.mjs": {
+      "sha256": "96bdfba1a79176b9a03957b0c20cbb4f723af30ef67f3d8c34091ad1746dabaa"
+    },
+    "plugins/taste-impeccable/skills/design-frontend/references/taste/scripts/moments.mjs": {
+      "sha256": "f4a107ca9791ffcb03ff5a568953c1b3a6b17c89369d12ea6247de01b2734b91"
+    },
+    "plugins/taste-impeccable/skills/design-frontend/references/taste/scripts/openings.mjs": {
+      "sha256": "1b1a98cee3ec8899a44733c77efbb19701663916ae412ddde96bf9bb8ad50dd2"
+    },
+    "plugins/taste-impeccable/skills/design-frontend/references/taste/scripts/page-rhythm.mjs": {
+      "sha256": "6308f8dfb91383b64d09e9b20f574fa82adc6f62e3d104814f59ea33cbb7c3b6"
+    },
+    "plugins/taste-impeccable/skills/design-frontend/references/taste/scripts/part-fixtures.mjs": {
+      "sha256": "7a03ddd06451e40f81e0f11cec2c35822186f6a61c4cb78ed1bd0d56b1837008"
     },
     "plugins/taste-impeccable/skills/design-frontend/references/taste/scripts/photos.mjs": {
-      "sha256": "c08e6872c823408793b211e42cf0df2aac132ae176f0fcb376c25a054b216b13"
+      "sha256": "25bb9a7c41450e3eff75ddd61501b34f5bc3c401e5e09c80b7f3e7b98072d5c8"
+    },
+    "plugins/taste-impeccable/skills/design-frontend/references/taste/scripts/picture-phone-checks.mjs": {
+      "sha256": "b237581c2384aed85311482825090517903b911aa33c8158599dfd4fdd62958e"
+    },
+    "plugins/taste-impeccable/skills/design-frontend/references/taste/scripts/place-address.mjs": {
+      "sha256": "8324baa19eeecce18767dc6db5f2256ee2119121bce5c9c9fecba5ea1f56ecd3"
+    },
+    "plugins/taste-impeccable/skills/design-frontend/references/taste/scripts/rule-checks.mjs": {
+      "sha256": "3c4eb0a9ad5fe24a70defcb2eb6abee995516fd84c7ebdaf2ea2be6ce5f6a859"
+    },
+    "plugins/taste-impeccable/skills/design-frontend/references/taste/scripts/screen-checks.mjs": {
+      "sha256": "8dc95c9b794cc43f486d5f5fd2cb75f8a7201ed34702c238bb4488653beb73a2"
     },
     "plugins/taste-impeccable/skills/design-frontend/references/taste/scripts/shoot.mjs": {
-      "sha256": "5d2da442e1c23fc15ac94646a793303d4dd2f78660021cf99a4d034834a17554"
+      "sha256": "e7b4a150fdf861c55f0ad8898eb6a6fc773d573fdb0e025bc2dfd657936ee397"
+    },
+    "plugins/taste-impeccable/skills/design-frontend/references/taste/scripts/slip-checks.mjs": {
+      "sha256": "c0baec8b37287ee073a8bde4e3e0573fa6c489c835bc3c3af78c199bbb3f82b4"
     },
     "plugins/taste-impeccable/skills/design-frontend/references/taste/scripts/start.mjs": {
-      "sha256": "19361782dc212843a1ccd6f302379da65ea468ef6eaf380fca12cbb542e50ba3"
+      "sha256": "2c19efd76d9ab2a2b4a2f1546c44c38b7d46da16483ac1caecef1a17d47362fa"
+    },
+    "plugins/taste-impeccable/skills/design-frontend/references/taste/scripts/still-finish.mjs": {
+      "sha256": "dc83aa7c7ea73df0b9baf0ac832d2dd37829d9a90c1d878fb4b366f57f1493dc"
+    },
+    "plugins/taste-impeccable/skills/design-frontend/references/taste/scripts/story-check.mjs": {
+      "sha256": "b807141b4822de03de2ae4684a1bdca9d15a1df5b3a761f69374363fa6a1380a"
+    },
+    "plugins/taste-impeccable/skills/design-frontend/references/taste/scripts/study-checks.mjs": {
+      "sha256": "14293417bd728ec2aeaf2368eebce4c69e56c68143dab84f878583da0fe68ebd"
     },
     "plugins/taste-impeccable/skills/design-frontend/scripts/detect.mjs": {
       "sha256": "b38c059a1e54be1fe229221f8987e278d7ce178fcf0a8975d9d06eef9eb32772"

@@ -69,12 +69,12 @@ with no user-facing interface, stop using this skill entirely.
 
 ## Phase 1: Taste design read
 
-Read `references/taste/guide.md` for Taste 2.5's page-kind and composition guidance.
+Read `references/taste/guide.md` for Taste 2.6's page-kind and composition guidance.
 Apply it only within the Phase 0 scope. Inventory the real offer, audience, primary
 transaction, material and proof. Plan each section around one useful claim and its
 supporting content. Preserve the project's existing palette, type and components
-where established. When new tokens are needed, `scripts/start.mjs deal --page <kind>`
-under `references/taste/` can suggest a palette and type pairing; integrate the
+where established. When new tokens are needed, `scripts/start.mjs deal --page <kind> --no-recent`
+with `tech`, `software`, `gaming`, `product`, `service` or `place` under `references/taste/` can suggest a palette and type pairing; integrate the
 chosen tokens into the project's own styles. Record the rationale locally, away
 from the independent review packet. Do not copy its optional upstream kit links.
 

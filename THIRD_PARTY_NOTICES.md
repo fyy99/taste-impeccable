@@ -3,7 +3,7 @@
 本项目包含经筛选、重组或改写的第三方材料。Taste 和 Impeccable 的名称仅用于说明来源；本项目不是两者的官方发行版，也不代表原作者背书。
 
 <!-- BEGIN GENERATED UPSTREAM PINS -->
-- Taste：`refs/heads/main` → `952435f63acece7d2fcb4b4d3c1786c1c43603e0`
+- Taste：`refs/heads/main` → `bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb`
 - Impeccable：`refs/tags/skill-v4.13.16` → `df119e726bdb4cb2d3a86a9c45b91eaaaabb5135`
 <!-- END GENERATED UPSTREAM PINS -->
 
@@ -14,7 +14,7 @@
 - 原作者：Leonxlnx
 - 许可证：MIT，全文见 `LICENSES/TASTE-MIT.txt`
 
-本项目携带 Taste 2.5.1 的实现参考、配色与字体数据、检测元数据和经过筛选的工具。
+本项目携带 Taste 2.6 的实现参考、配色与字体数据、检测元数据和经过筛选的工具。
 保留原始 JSON 字节，来源与 SHA-256 在 upstreams.lock.json 逐文件绑定；
 其余衍生文件带来源标记。未打包上游 finish gate、hooks、模板、演示媒体或第三方
 图标。库中图片链接不表示本项目拥有图片权利，使用前须核验来源、授权与署名。
