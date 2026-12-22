@@ -4,7 +4,7 @@
 
 <!-- BEGIN GENERATED UPSTREAM PINS -->
 - Taste：`refs/heads/main` → `bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb`
-- Impeccable：`refs/tags/skill-v4.13.16` → `df119e726bdb4cb2d3a86a9c45b91eaaaabb5135`
+- Impeccable：`refs/tags/skill-v4.13.20` → `d2467a4db581015a38ace64c73ed188ce4e1fd00`
 <!-- END GENERATED UPSTREAM PINS -->
 
 ## Taste
