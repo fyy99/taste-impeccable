@@ -3,7 +3,7 @@
 本项目包含经筛选、重组或改写的第三方材料。Taste 和 Impeccable 的名称仅用于说明来源；本项目不是两者的官方发行版，也不代表原作者背书。
 
 <!-- BEGIN GENERATED UPSTREAM PINS -->
-- Taste：`refs/heads/main` → `bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb`
+- Taste：`refs/heads/main` → `033b4aa63209158a6a8dd90c8a20bc2e782efbca`
 - Impeccable：`refs/tags/skill-v4.13.21` → `2160106898cabc7f9ba307d0dc02f1facd055cd2`
 <!-- END GENERATED UPSTREAM PINS -->
 
