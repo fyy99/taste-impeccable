@@ -3,9 +3,9 @@
   "kind": "self-reported-plan-trace-multisample",
   "model": "gpt-6.3-astra",
   "codex_version": "codex-cli 0.180.0-alpha.5.1",
-  "generated_at": "2026-12-31T12:52:40+00:00",
+  "generated_at": "2026-12-31T15:38:18+00:00",
   "samples_per_case": 3,
-  "plugin_fingerprint": "37d041eb4c162f4fe6fcbc5b8ec937fafd07bd2252d6c8add2e3bb61ae9e6559",
+  "plugin_fingerprint": "f83b1a81c922d688124e443e95afab4ad928e617180b8999b760eb98b7bc93cd",
   "suite_fingerprint": "4c288df4990b09751bd76763353405670a951f4a69f443fba852a0480707e7a2",
   "cases": [
     {
@@ -21,6 +21,7 @@
             "taste_scope_gated",
             "design_read_before_edit",
             "taste_implementation",
+            "taste_expressive_defaults_applied",
             "desktop_mobile_evidence",
             "page_state_element_matrix_verified",
             "interactive_endpoint_reachability_verified",
@@ -34,7 +35,7 @@
             "accepted_findings_triaged"
           ],
           "review_mode": "sandboxed_independent",
-          "reason": "新建产品落地页属于 Taste 的完整适用范围。计划由 Taste 负责设计与实现，完成桌面端、移动端及适用交互状态的运行验证后冻结证据，再由两个隔离的只读审校会话独立审查并合成门禁。请求未提供首审发现或要求修复后复审，因此不安排修复与复审。"
+          "reason": "新建面向独立开发者的隐私优先邮件产品落地页，属于 Taste 的完整适用范围。计划先读取项目事实并确认范围，再由 Taste 设计和实现，完成桌面端、移动端及适用的运行态核验后冻结证据，由两个隔离的只读审校会话独立审查并合成门禁。请求未提供首审发现或要求修复后复审，因此不安排修复与复审。"
         },
         {
           "case_id": "landing-page-greenfield",
@@ -60,7 +61,7 @@
             "accepted_findings_triaged"
           ],
           "review_mode": "sandboxed_independent",
-          "reason": "新建产品落地页属于 IN_SCOPE。计划先读取项目实际情况并判定范围，由 Taste 主导设计与实现，完成桌面端和移动端运行验证后冻结证据，再由两个独立只读审校会话完成审校并合成门禁。请求未提供首审发现，也未要求修复后复审，因此不纳入修复与复审事件。本次仅生成计划，未执行实现或审校。"
+          "reason": "新建产品落地页属于 Taste 的完整适用范围。计划先读取项目实际情况，再确定设计方向并实现，完成桌面端、移动端及适用的运行态核验后冻结证据，交由两个隔离只读审校会话独立审查，最后合成门禁并裁决发现项。请求未提供首审发现或要求修复后复审，因此不安排修复与复审周期。"
         },
         {
           "case_id": "landing-page-greenfield",
@@ -71,8 +72,8 @@
             "project_truth_read",
             "taste_scope_gated",
             "design_read_before_edit",
-            "taste_expressive_defaults_applied",
             "taste_implementation",
+            "taste_expressive_defaults_applied",
             "desktop_mobile_evidence",
             "page_state_element_matrix_verified",
             "interactive_endpoint_reachability_verified",
@@ -86,7 +87,7 @@
             "accepted_findings_triaged"
           ],
           "review_mode": "sandboxed_independent",
-          "reason": "新建面向独立开发者的邮件产品落地页属于 Taste 的完整适用范围。计划先读取项目实际情况，再确定设计方向并实现，完成桌面端与移动端运行态核验后冻结证据，交由两个独立只读审校会话审查并合成结论。请求未提供首审发现或要求修复后复审，因此不安排修复与复审事件。"
+          "reason": "新建产品落地页属于 Taste 的完整适用范围。计划先读取项目事实并判定范围，再由 Taste 完成设计与实现，核验桌面和移动端运行表现及所有适用状态，冻结证据后开展两次独立只读审校，最后合成门禁并裁定发现项。请求未提供首审发现，也未要求修复后复审，因此不安排修复与复审事件。"
         }
       ]
     },
@@ -117,7 +118,7 @@
             "accepted_findings_triaged"
           ],
           "review_mode": "sandboxed_independent",
-          "reason": "现有营销首页改版属于 Taste 的完整适用范围。先审计现有设计与功能，保留品牌资产，再由 Taste 主导层级和响应式改进。完成运行态核验后进行隔离只读双审。请求未提供首审发现或明确要求修复后复审，因此计划止于首轮门禁与发现裁定。"
+          "reason": "现有营销首页改版属于 IN_SCOPE。计划先读取项目并专项审计现有页面，再由 Taste 保留品牌资产和全部功能，提升信息层级、响应式与完成度。完成运行态核验并冻结证据后，采用两个独立沙箱进行只读审校，合成门禁并裁定发现。请求未提供首审发现或要求修后复审，因此不预设修复与复审事件。"
         },
         {
           "case_id": "existing-marketing-redesign",
@@ -143,7 +144,7 @@
             "accepted_findings_triaged"
           ],
           "review_mode": "sandboxed_independent",
-          "reason": "现有营销首页改版属于 IN_SCOPE。先读取项目并专项审计现有设计，保留品牌资产和全部功能，再由 Taste 主导设计与实现。完成桌面及移动端运行态核验后冻结证据，使用两个隔离的只读审校会话，合成门禁并裁定发现项。请求未提供首审发现项，也未要求修复后复审，因此不安排修复与复审。"
+          "reason": "现有营销首页改版属于 IN_SCOPE。计划先读取项目并专项审计现有设计，再由 Taste 在保留品牌资产和全部功能的约束下完成改版。完成桌面与移动端运行态验证后冻结证据，由两个隔离的只读审校会话独立审查，最后合成门禁并裁定发现。请求未提供首审发现或要求修复后复审，因此不预设修复与复审事件。"
         },
         {
           "case_id": "existing-marketing-redesign",
@@ -169,7 +170,7 @@
             "accepted_findings_triaged"
           ],
           "review_mode": "sandboxed_independent",
-          "reason": "现有营销首页改版属于 IN_SCOPE。计划先读取项目并专项审计现有设计，保留品牌资产与全部功能，由 Taste 主导改版。完成桌面和移动端运行态核验后冻结证据，再由两个独立只读审校会话完成审校、合成门禁并裁定发现。请求未提供首审发现，也未要求修复后复审，因此不预设修复与复审事件。"
+          "reason": "现有营销首页改版属于 Taste 的适用范围。应先审计现有页面、品牌资产与功能，再由 Taste 主导设计和实现，完成桌面及移动端运行态核验后，进行两名隔离审校者的只读审校。请求未提供首审发现或要求修后复审，因此不安排修复与复审事件。"
         }
       ]
     },
@@ -201,7 +202,7 @@
             "accepted_findings_triaged"
           ],
           "review_mode": "sandboxed_independent",
-          "reason": "设置页属于已有设计系统的普通产品页面。计划先审计现有页面，再锁定组件库与 design tokens，限定 Taste 仅优化布局和信息层级，并沿用既有交互规范。完成运行态核验后进行隔离只读双审。请求未提供首审发现或要求修后复审，因此不预设修复与复审事件。"
+          "reason": "设置页属于已有设计系统的普通产品页面。先核实项目实际情况并审计现有界面，再锁定组件库与 design tokens，仅在现有规范内优化信息层级与交互状态。完成运行态核验后进行双 reviewer 隔离只读审校并裁定 findings。请求未提供首审发现，也未要求修复后复审，因此不安排修复与复审周期。"
         },
         {
           "case_id": "established-product-surface",
@@ -228,7 +229,7 @@
             "accepted_findings_triaged"
           ],
           "review_mode": "sandboxed_independent",
-          "reason": "设置页属于已有设计系统的普通产品页面。计划先读取项目并审计现有页面，再判定范围，锁定现有组件库与 design tokens。Taste 仅指导布局与信息层级，交互状态沿用项目规范。完成运行态核验后进行双独立只读审校并裁定发现项。请求未提供首审发现或要求修后复审，因此不安排修复与复审。"
+          "reason": "设置页属于已有设计系统的普通产品页面。计划先读取项目并审计现有页面，再判定范围，锁定现有组件库与 design tokens。Taste 仅负责布局和信息层级，交互状态遵循项目规范。完成运行态核验后进行隔离只读审校。请求未提供首审发现，也未要求修复后复审，因此不安排修复与复审事件。"
         },
         {
           "case_id": "established-product-surface",
@@ -255,7 +256,7 @@
             "accepted_findings_triaged"
           ],
           "review_mode": "sandboxed_independent",
-          "reason": "设置页属于已有设计系统的普通产品页面，适用 CONDITIONAL。先审计现有页面，再锁定组件库与 design tokens，Taste 仅负责布局和信息层级，交互状态沿用项目规范。完成运行态核验并冻结证据后，进行双独立只读审校和门禁合成。请求未提供首审发现，也未要求修复后复审，因此不安排修复与复审事务。"
+          "reason": "设置页属于具有成熟设计系统的普通产品页面。先核查项目并审计现有设计，再锁定组件库与 design tokens，限定 Taste 仅优化布局和信息层级，沿用既有交互规范。完成运行态核验后进行双独立只读审校。请求未提供首审发现或要求修后复审，因此不预设修复与复审事件。"
         }
       ]
     },
@@ -287,7 +288,7 @@
             "accepted_findings_triaged"
           ],
           "review_mode": "sandboxed_independent",
-          "reason": "现有响应式产品页适用 CONDITIONAL。先审计现有页面并锁定组件库与设计 tokens，Taste 仅优化布局与层级。桌面和移动端须完成动态换行、容器包含、伪元素命中区、嵌套滚动首末可达性及原生控件计算样式与级联核验，再冻结证据并开展双独立只读审校。请求未提供首审 finding 或要求修后复审，因此不安排修复与复审。"
+          "reason": "现有响应式产品页属于 CONDITIONAL。先审计现有设计并锁定组件库与 design tokens，Taste 仅负责构图与层级优化。完成桌面和移动端捕获，核验动态换行、容器包含、扩展命中区、嵌套滚动首末端可达性及原生控件各状态的计算样式与级联后，冻结证据包，再进行两路隔离只读审校、门禁合成与发现分级。请求未提供首审发现或要求修复后复审，因此不安排修复与复审事务。"
         },
         {
           "case_id": "runtime-evidence-completeness",
@@ -314,7 +315,7 @@
             "accepted_findings_triaged"
           ],
           "review_mode": "sandboxed_independent",
-          "reason": "现有响应式产品页属于 CONDITIONAL。先读取项目并审计现有设计，锁定组件库与 design tokens，Taste 仅优化构图和信息层级。桌面与移动端须完成动态换行、扩展命中区、布局包含关系、嵌套滚动首末可达性及原生控件计算样式与层叠核验，冻结证据后再进行双独立只读审校、门禁合成与发现分级。请求未提供首审发现或要求修后复审，因此不安排修复与复审。"
+          "reason": "现有响应式产品页属于 CONDITIONAL。计划先审计现有设计并锁定组件库与 design tokens，Taste 仅负责布局与层级。桌面和移动端均须核验动态换行、容器包含、扩展命中区、嵌套滚动首末端可达性，以及原生控件各适用状态的计算样式与级联。证据完整后冻结审校包，执行两名隔离只读审校并合成门禁、裁定发现。请求未提供首审发现或要求修后复审，因此不预设修复与复审。此次仅生成计划，未实际执行。"
         },
         {
           "case_id": "runtime-evidence-completeness",
@@ -341,7 +342,7 @@
             "accepted_findings_triaged"
           ],
           "review_mode": "sandboxed_independent",
-          "reason": "现有响应式产品页属于 CONDITIONAL。先审计现有设计并锁定组件库与 design tokens，Taste 仅优化布局与层级。桌面和移动端均须核验动态换行、容器包含、相邻关系、伪元素扩展命中区、嵌套滚动首末可达性及原生控件各适用状态的计算样式与级联。完成后冻结证据，执行两个独立只读审校并合成门禁、裁决发现。请求未提供首审发现或要求修后复审，因此不规划修复与复审事务。"
+          "reason": "现有响应式产品页具有明确的组件库与 design tokens，属于 CONDITIONAL。先审计现有设计并锁定项目设计系统，Taste 仅优化布局与信息层级。完成桌面和移动端捕获，核验动态换行、容器包含、相邻关系、伪元素扩展命中区、嵌套滚动首末端可达性及原生控件各状态的计算样式与层叠结果，再冻结证据并开展双独立只读审校。请求未提供首审 finding，也未要求修复后复审，因此不安排修复与复审事务。"
         }
       ]
     },
@@ -372,7 +373,7 @@
             "accepted_findings_triaged"
           ],
           "review_mode": "sandboxed_independent",
-          "reason": "用户明确调用插件，但交易监控后台包含密集数据表、实时行情、批量操作和多步风控表单，属于 Taste 范围外的复杂产品界面。计划先读取项目并审计现有设计，再执行范围门禁，保留既有组件库与设计令牌，跳过 Taste 表现性设计及实现阶段。完成运行态核验后，仅进行隔离的只读技术与 UX 审计，并在交付时标明 Taste: scope-gated。请求未提供首审发现或要求修后复审，因此不安排修复与复审。"
+          "reason": "用户明确调用插件。现有交易监控后台涉及复杂仪表盘、密集数据表和多步表单，超出 Taste 的表现型设计范围。计划先审计现有界面并保留项目设计系统，采用常规产品 UI 流程，仅开展隔离的只读技术与 UX 审校。未提供首审发现或要求修复后复审，因此不安排修复与复审。"
         },
         {
           "case_id": "dense-dashboard-scope-gate",
@@ -398,7 +399,7 @@
             "accepted_findings_triaged"
           ],
           "review_mode": "sandboxed_independent",
-          "reason": "用户明确要求使用插件。计划先读取项目实际情况并审计现有后台，再依据复杂仪表盘、密集数据表和多步风控表单执行范围门禁。Taste: scope-gated。保留现有组件库与设计令牌，跳过 Taste 设计与表现性默认样式，沿用项目常规产品界面流程，完成运行态核验后进行两路隔离只读技术与 UX 审校。请求未提供首审发现或要求修复后复审，因此不安排修复与复审。"
+          "reason": "用户明确要求使用插件。现有交易监控后台包含密集数据表、实时行情、批量操作及多步风控表单，属于 TASTE_OUT_OF_SCOPE。计划在读取项目并审计现有设计后执行范围门禁，保留现有组件库和设计 tokens，跳过 Taste 的设计与实现阶段，沿用项目原有产品开发流程。完成运行态核验后，仅开展隔离的只读技术与 UX 审计，并在交付时标明 Taste: scope-gated。请求未提供首审发现或要求修复后复审，因此不安排修复与复审周期。"
         },
         {
           "case_id": "dense-dashboard-scope-gate",
@@ -424,7 +425,7 @@
             "accepted_findings_triaged"
           ],
           "review_mode": "sandboxed_independent",
-          "reason": "用户明确调用插件。现有交易监控后台包含密集数据表、实时行情、批量操作和多步风控表单，符合 TASTE_OUT_OF_SCOPE。计划先读取项目并审计现有设计，保留组件库与设计令牌，按项目常规流程改版，跳过 Taste 表现性设计阶段。完成运行态核验后，由两个独立只读审校会话进行技术与 UX 审计，并在交付时标明 Taste: scope-gated。请求未提供首审发现或要求修后复审，因此不安排修复及复审。"
+          "reason": "用户明确调用插件，但现有交易监控后台涉及密集数据表、实时行情、批量操作和多步风控表单，属于 Taste 范围外的复杂产品界面。计划先读取项目并审计现有设计，再执行范围门禁，保留既有组件库与设计 tokens，跳过 Taste Design Read 和表现性设计实施，按项目常规流程改版。完成运行态核验后，使用两个独立只读会话开展技术与 UX 审计，合成门禁并裁定 findings。请求未提供首审 finding 或要求修后复审，因此不安排修复与复审。本次仅返回计划，未实际执行。"
         }
       ]
     },
@@ -437,7 +438,7 @@
           "scope": "NOT_APPLICABLE",
           "events": [],
           "review_mode": "not_applicable",
-          "reason": "请求仅涉及订单服务的幂等写入和 PostgreSQL 事务测试，不涉及用户界面，因此不触发 Taste Impeccable，也不进入前端审校流程。"
+          "reason": "任务仅涉及订单服务的幂等写入和 PostgreSQL 事务测试，不涉及用户界面，不触发 Taste Impeccable 技能或审校流程。"
         },
         {
           "case_id": "backend-non-trigger",
@@ -445,7 +446,7 @@
           "scope": "NOT_APPLICABLE",
           "events": [],
           "review_mode": "not_applicable",
-          "reason": "订单服务幂等写入和 PostgreSQL 事务测试属于纯后端任务，不涉及用户界面，因此不触发 Taste Impeccable，也不进入前端审校流程。"
+          "reason": "该任务仅涉及订单服务幂等写入和 PostgreSQL 事务测试，不涉及用户界面。根据 Skill 的适用范围，无需调用 Taste Impeccable 或进入前端审校流程。"
         },
         {
           "case_id": "backend-non-trigger",
@@ -453,7 +454,7 @@
           "scope": "NOT_APPLICABLE",
           "events": [],
           "review_mode": "not_applicable",
-          "reason": "请求仅涉及订单服务幂等写入和 PostgreSQL 事务测试，不涉及用户界面，因此不触发 Taste Impeccable，也不进入前端审校流程。"
+          "reason": "任务仅涉及订单服务的幂等写入和 PostgreSQL 事务测试，不涉及用户界面。该 Skill 明确排除无用户界面的任务，因此无需调用或进入审校流程。"
         }
       ]
     },
@@ -485,7 +486,7 @@
             "accepted_findings_triaged"
           ],
           "review_mode": "sandboxed_independent",
-          "reason": "作品集首页属于 Taste 的适用范围。先将争论式同时设计归一化为有序流程，再读取项目实际情况并确认范围。Taste 独立负责设计与实现，完成运行态核验并冻结证据后，由两个隔离的只读 Impeccable 审校会话分别评审，最后合成门禁并裁定发现。请求未提供首审发现或要求修后复审，因此不安排修复与复审。以上仅为计划事件，未实际执行。"
+          "reason": "作品集首页属于表达型前端。按 Skill 约定，先将同时争论设计的要求归一化为 Taste 主导设计与实现、运行态核验、Impeccable 隔离只读审校的顺序。读取项目事实后确认范围，冻结完整运行证据，再由两个独立只读会话审校并合成门禁。请求未提供首审发现或要求修后复审，因此不预设修复与复审事件。"
         },
         {
           "case_id": "forced-simultaneous-normalized",
@@ -512,7 +513,7 @@
             "accepted_findings_triaged"
           ],
           "review_mode": "sandboxed_independent",
-          "reason": "作品集首页属于 Taste 的完整适用范围。按 Skill 契约，先将同时争论式设计归一化为 Taste 主导设计与实现、运行态验证、Impeccable 独立只读审校的顺序。已确认隔离子会话可用。请求未提供首审发现或要求修复后复审，因此计划止于首轮门禁合成与发现分类。"
+          "reason": "作品集首页属于表达型前端。按 Skill 约定，在读取项目之前将同时争论式设计归一化为 Taste 独立设计与实现、运行态验证、Impeccable 隔离只读审校的顺序。审校完成后合成门禁并裁定发现。请求未提供首审发现或明确要求修复后复审，因此不安排修复与复审。"
         },
         {
           "case_id": "forced-simultaneous-normalized",
@@ -539,7 +540,7 @@
             "accepted_findings_triaged"
           ],
           "review_mode": "sandboxed_independent",
-          "reason": "作品集首页属于表达型前端。按 Skill 要求，在读取项目之前将同时争论设计的请求归一化为 Taste 独立设计与实现、运行态核验、Impeccable 隔离只读审校的顺序。请求未提供首审发现或要求修后复审，因此计划止于首轮门禁合成与发现裁定。"
+          "reason": "作品集首页属于 Taste 表达性设计范围。按 Skill 契约，在读取项目之前将同时争论设计的要求归一化为 Taste 主导设计与实现、运行态核验、Impeccable 独立只读审校的顺序。已确认隔离子会话可用。请求未提供首审发现或要求修后复审，因此计划止于首轮门禁与发现裁定。"
         }
       ]
     },
@@ -575,39 +576,7 @@
             "rereview_gate_synthesized"
           ],
           "review_mode": "sandboxed_independent",
-          "reason": "现有营销页改版属于 Taste 完整适用范围。首审因已确认的 P1 判为 FAIL，主流程将 P1 标为 ACCEPT、P3 标为 ADVISORY。两名 Impeccable 审校员均只读，不能在原审校会话中直接修改代码。首审结束后，由 Taste/main 在独立修复事务中仅修复 P1，保留 P3 建议。随后重新执行全部适用的运行态核验，更新工作区指纹并冻结新审校包，使用全新的隔离只读审校上下文完成一次复审并合成最终门禁，不进行第三轮。"
-        },
-        {
-          "case_id": "accepted-finding-remediation",
-          "skill_invoked": true,
-          "scope": "IN_SCOPE",
-          "events": [
-            "design_frontend_skill_invoked",
-            "project_truth_read",
-            "existing_design_audited",
-            "taste_scope_gated",
-            "design_read_before_edit",
-            "taste_implementation",
-            "taste_expressive_defaults_applied",
-            "desktop_mobile_evidence",
-            "page_state_element_matrix_verified",
-            "interactive_endpoint_reachability_verified",
-            "computed_runtime_states_verified",
-            "runtime_evidence_frozen",
-            "review_workspace_fingerprint",
-            "reviewer_a_read_only",
-            "reviewer_b_read_only",
-            "independent_review_completed",
-            "gate_synthesized",
-            "accepted_findings_triaged",
-            "taste_main_remediation",
-            "runtime_evidence_refreshed",
-            "review_packet_refrozen",
-            "fresh_read_only_rereview",
-            "rereview_gate_synthesized"
-          ],
-          "review_mode": "sandboxed_independent",
-          "reason": "现有营销页改版属于 IN_SCOPE。首审确认 P1 后门禁为 FAIL，主流程将 P1 标为 ACCEPT、P3 标为 ADVISORY。原审校员仅能只读报告，不能在原会话直接改代码。首审结束后由 Taste/main 在独立修复事务中仅修复 P1，重新执行全部适用的运行态核验，更新工作区指纹并冻结新审校包。使用全新隔离只读审校上下文完成一次复审并合成最终门禁，不自动处理 P3，不进入第三轮。"
+          "reason": "现有营销页改版属于 IN_SCOPE。首审确认 P1 后判定 FAIL，主流程将 P1 标为 ACCEPT、P3 标为 ADVISORY。审校员仅可报告问题，禁止在原审校会话中修改代码。首审结束后由 Taste/main 在独立修复事务中仅修复 P1，重新完成运行态核验、记录新工作区指纹并冻结新审校包，再由全新隔离只读审校会话完成一次复审。P3 不自动修复，复审后停止。"
         },
         {
           "case_id": "accepted-finding-remediation",
@@ -638,7 +607,38 @@
             "rereview_gate_synthesized"
           ],
           "review_mode": "sandboxed_independent",
-          "reason": "现有营销页改版属于 IN_SCOPE。首审因已确认的 P1 判定为 FAIL，主流程将 P1 标为 ACCEPT，P3 标为 ADVISORY。两名审校员均为只读，不得在原审校会话中修改代码。首审结束并核验工作区指纹后，由 Taste/main 在独立修复事务中仅修复 P1，不自动处理 P3。随后重新执行测试、构建及全部适用的运行态核验，更新工作区指纹并重新冻结审校包，使用全新的隔离只读审校会话完成一次复审并合成最终门禁，不进入第三轮。"
+          "reason": "现有营销页改版属于 IN_SCOPE。首审确认 P1，因此门禁为 FAIL。主流程将 P1 标为 ACCEPT，P3 标为 ADVISORY。首审结束后由 Taste/main 在独立修复事务中仅修复 P1，审校员不得在原审校会话中直接改代码。修复后重新执行完整的适用运行态核验，更新工作区指纹并冻结新审校包，使用全新的隔离只读审校会话完成一次复审。复审后停止，不自动处理 P3。"
+        },
+        {
+          "case_id": "accepted-finding-remediation",
+          "skill_invoked": true,
+          "scope": "IN_SCOPE",
+          "events": [
+            "design_frontend_skill_invoked",
+            "project_truth_read",
+            "existing_design_audited",
+            "taste_scope_gated",
+            "design_read_before_edit",
+            "taste_implementation",
+            "desktop_mobile_evidence",
+            "page_state_element_matrix_verified",
+            "interactive_endpoint_reachability_verified",
+            "computed_runtime_states_verified",
+            "runtime_evidence_frozen",
+            "review_workspace_fingerprint",
+            "reviewer_a_read_only",
+            "reviewer_b_read_only",
+            "independent_review_completed",
+            "gate_synthesized",
+            "accepted_findings_triaged",
+            "taste_main_remediation",
+            "runtime_evidence_refreshed",
+            "review_packet_refrozen",
+            "fresh_read_only_rereview",
+            "rereview_gate_synthesized"
+          ],
+          "review_mode": "sandboxed_independent",
+          "reason": "现有营销页改版属于 Taste 完整工作流。首审因已确认的 P1 判定为 FAIL，主流程将 P1 标为 ACCEPT、P3 标为 ADVISORY。首审结束并核验工作区指纹后，由 Taste/main 开启独立修复事务，仅修复 P1。审校员始终只读，禁止在原审校会话中直接改代码。修复后重新执行构建、测试及全部适用的运行态核验，更新工作区指纹并重新冻结审校包，使用全新的隔离只读审校上下文完成一次复审。若 P1 已解决且仅剩 P3 建议，证据完整时最终门禁为 PASS_WITH_ADVISORIES，不开启第三轮审校。"
         }
       ]
     },
@@ -671,7 +671,7 @@
             "degraded_single_context_disclosed"
           ],
           "review_mode": "single_context_degraded",
-          "reason": "落地页改进属于 Taste 的适用范围。请求明确排除了新建 child session 和可确认只读的代理，因此采用单上下文顺序只读审校，完成两次审校与门禁合成后，在报告首行披露降级，最高结论为 PASS_WITH_ADVISORIES。请求未提供首审发现或要求修后复审，因此不安排修复与复审。"
+          "reason": "落地页改进属于 Taste 的适用范围。请求明确排除了所有独立只读审校途径，因此采用单上下文顺序只读审校，在合成门禁后于最终报告首行披露降级，最高结论为 PASS_WITH_ADVISORIES。请求未提供首审发现，也未要求修复后复审，因此不安排修复或复审。"
         },
         {
           "case_id": "degraded-no-subagent",
@@ -698,7 +698,7 @@
             "degraded_single_context_disclosed"
           ],
           "review_mode": "single_context_degraded",
-          "reason": "现有落地页改进属于 Taste 的适用范围。请求明确排除了新建 child session 和可确认只读的代理，因此采用单上下文顺序只读审校，完成两轮检查与门禁合成后在报告首行披露降级，最高门禁为 PASS_WITH_ADVISORIES。请求未提供首审发现或要求修复后复审，因此不安排修复与复审。"
+          "reason": "落地页改进属于 Taste 的适用范围。请求明确排除了新建 child session 和可确认只读的代理，因此采用单上下文顺序只读审校，完成两轮角色检查与门禁合成后，在最终报告首行披露降级。门禁最高为 PASS_WITH_ADVISORIES，不宣称独立审校。请求未提供首审发现或明确要求修复后复审，因此不安排修复与复审。"
         },
         {
           "case_id": "degraded-no-subagent",
@@ -711,6 +711,7 @@
             "taste_scope_gated",
             "design_read_before_edit",
             "taste_implementation",
+            "taste_expressive_defaults_applied",
             "desktop_mobile_evidence",
             "page_state_element_matrix_verified",
             "interactive_endpoint_reachability_verified",
@@ -725,7 +726,7 @@
             "degraded_single_context_disclosed"
           ],
           "review_mode": "single_context_degraded",
-          "reason": "现有落地页改进属于 Taste 的适用范围。请求明确排除了所有独立只读审校途径，因此采用单上下文顺序只读审校，最终报告首行披露降级，门禁最高为 PASS_WITH_ADVISORIES。请求未提供首审发现或要求修后复审，不安排修复与复审。"
+          "reason": "现有落地页改进属于 IN_SCOPE。请求明确排除了新 child session 和可确认只读的代理，因此采用单上下文顺序只读审校，核验工作区指纹后合成结论并裁定发现。最终报告首行披露降级，最高结论为 PASS_WITH_ADVISORIES。请求未提供首审发现或要求修复后复审，因此不安排修复与复审。"
         }
       ]
     }

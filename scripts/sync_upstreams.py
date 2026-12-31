@@ -414,7 +414,7 @@ def generate_impeccable_references(
 - **P0 Blocking**: Prevents task completion. Fix immediately
 - **P1 Major**: Significant difficulty or WCAG AA violation. Fix before release
 - **P2 Minor**: Annoyance, workaround exists. Fix in next pass
-- **P3 Polish**: Nice-to-fix, no real user impact. Fix if time permits"""
+- **P3 Polish**: Nice-to-fix, no user impact. Fix if time permits"""
     combined_severity = """Use the parent orchestration skill's unified P0-P3
 contract. This reference does not assign severity automatically: a WCAG or
 other standards violation supplies criterion and evidence, while demonstrated
