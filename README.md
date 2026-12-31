@@ -154,7 +154,9 @@ CLI 的实际版本，优先运行较新版。默认读取当前任务最新运�
 
 ## 许可
 
-本项目自有代码采用 MIT；衍生的 Taste 内容遵循 MIT，衍生的 Impeccable 内容遵循 Apache-2.0 并保留 NOTICE。详见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) 和 `LICENSES/`。
+自 v0.13.0 起，本项目自有代码与文档采用 [MITNC-1.0](LICENSE)（MIT + No Claude）。第 2 条规定了排除对象和使用限制。此前按 MIT 发布的副本仍适用 MIT。
+
+Taste 衍生内容继续适用 MIT，Impeccable 衍生内容继续适用 Apache-2.0 并保留 NOTICE。详见[第三方声明](THIRD_PARTY_NOTICES.md)和[许可原文](LICENSES/)。
 
 ---
 
@@ -292,4 +294,6 @@ Official documentation and community practice support explicit roles, implementa
 
 ### License
 
-Original project code is MIT licensed. Derived Taste content remains under MIT; derived Impeccable content remains under Apache-2.0 with NOTICE preserved. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) and `LICENSES/`.
+Starting with v0.13.0, the project’s original code and documentation use [MITNC-1.0](LICENSE) (MIT + No Claude). Section 2 defines excluded parties and restrictions. Copies previously distributed under MIT retain that license.
+
+Taste-derived material remains under MIT. Impeccable-derived material remains under Apache-2.0 with its NOTICE preserved. See [third-party notices](THIRD_PARTY_NOTICES.md) and [license texts](LICENSES/).

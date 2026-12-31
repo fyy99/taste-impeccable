@@ -1,6 +1,6 @@
 {
   "name": "taste-impeccable",
-  "version": "0.12.3",
+  "version": "0.13.0",
   "description": "Taste-led frontend design with runtime geometry and reachability checks, isolated read-only Impeccable validation, and Taste-owned remediation.",
   "author": {
     "name": "fyy99",
@@ -8,7 +8,7 @@
   },
   "homepage": "https://github.com/fyy99/taste-impeccable#readme",
   "repository": "https://github.com/fyy99/taste-impeccable",
-  "license": "MIT AND Apache-2.0",
+  "license": "LicenseRef-MITNC-1.0 AND MIT AND Apache-2.0",
   "keywords": [
     "frontend",
     "design",

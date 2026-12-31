@@ -33,6 +33,6 @@ Impeccable 的原 NOTICE 进一步声明其 `skill/reference/ios.md` 和 `skill/
 
 ## 本项目许可
 
-除上述第三方内容及各文件另行标注外，本项目自有代码与文档采用根目录 `LICENSE` 中的 MIT License。第三方内容继续受各自许可证约束；根许可证不会替代这些条款。
+除上述第三方内容及各文件另行标注外，本项目自有代码与文档自 v0.13.0 起采用 [MITNC-1.0](LICENSE)（`LicenseRef-MITNC-1.0`）。第三方内容继续受各自许可证约束；根许可证不会替代这些条款。
 
 原生检测引擎由 `setup-detector.mjs` 从 Impeccable 官方固定 release 下载到用户缓存，按锁文件中的平台 SHA-256 校验；本仓库不重新分发原生二进制。`detect.mjs` 与 `engine.mjs` 是本项目的本地只读适配代码，只开放检测入口。
